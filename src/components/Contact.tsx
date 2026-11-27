@@ -44,7 +44,7 @@ export function Contact({ t, theme, locale }: { t: ContactText; theme: 'dark' | 
     {
       label: 'WhatsApp',
       href: `https://wa.me/6281380930824?text=${encodeURIComponent('Hello Zulfikar, I saw your portfolio and I would like to discuss a project or job opportunity with you.')}`,
-      value: t.whatsapp,
+      value: '+62 813-8093-0824',
     },
     { label: 'GitHub', href: 'https://github.com/zulfikars08', value: 'github.com/zulfikars08' },
     {

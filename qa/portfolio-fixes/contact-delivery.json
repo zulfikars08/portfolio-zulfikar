@@ -1,0 +1,19 @@
+{
+  "token": "PORTFOLIO-VERIFY-2026-11-27T09-31-05-316Z",
+  "subject": "Contact verification PORTFOLIO-VERIFY-2026-11-27T09-31-05-316Z",
+  "base": "https://portfolio-zulfikar.vercel.app",
+  "attempted": true,
+  "response": {
+    "status": 200,
+    "body": "{\"success\":true}"
+  },
+  "feedback": [
+    "Thank you! Your message has been sent successfully. I will review it and reply as soon as possible."
+  ],
+  "deliveryVerification": {
+    "status": "confirmed_inbox",
+    "source": "user confirmation via clarify",
+    "user_response": "Masuk ke Inbox",
+    "additional_tests_sent": 0
+  }
+}

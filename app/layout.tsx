@@ -8,8 +8,6 @@ const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono' });
 export const metadata: Metadata = {
   metadataBase: new URL('https://portfolio-zulfikar.vercel.app'),
   title: 'Zulfikar Airlangga Siswanto — Full Stack Developer Portfolio',
-  description:
-    'Professional portfolio of Zulfikar Airlangga Siswanto, a Full Stack Developer specializing in Laravel, Next.js, Flutter, PostgreSQL, ERP modules, dashboards, internal business systems, APIs, and mobile apps.',
   alternates: { canonical: '/' },
   robots: { index: true, follow: true },
   keywords: [
@@ -26,16 +24,12 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'Zulfikar Airlangga Siswanto — Full Stack Developer Portfolio',
-    description:
-      'Case-study driven portfolio focused on internal business systems, dashboards, ERP modules, APIs, and mobile apps using Laravel, Next.js, Flutter, and PostgreSQL.',
     type: 'website',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Zulfikar Airlangga Siswanto Portfolio' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Zulfikar Airlangga Siswanto — Full Stack Developer Portfolio',
-    description:
-      'Full Stack Developer specializing in business systems, dashboards, ERP modules, APIs, and mobile apps.',
     images: ['/og-image.png'],
   },
   icons: {

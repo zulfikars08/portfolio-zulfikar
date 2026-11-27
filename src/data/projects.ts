@@ -5,6 +5,7 @@ export type CaseStudy = {
   type: string;
   summary: string;
   liveUrl?: string;
+  liveDemoLabel?: string;
   githubUrl?: string;
   backendGithubUrl?: string;
   problem: string;
@@ -17,6 +18,8 @@ export type CaseStudy = {
   categories: ProjectCategory[];
   workflow: string[];
   screenshot?: string;
+  screenshotWidth?: number;
+  screenshotHeight?: number;
   demoVideo?: string;
   demoGif?: string;
   status?: string;
@@ -31,7 +34,6 @@ const rawProjects = {
       title: 'Article Management System',
       type: 'Portfolio Project',
       summary: 'A full-stack article management system with separate Vue.js frontend and Go REST API repositories. It supports creating, editing, publishing, drafting, previewing, paginating, and soft-deleting articles.',
-      liveUrl: 'https://sharing-vision-frontend-silk.vercel.app/',
       githubUrl: 'https://github.com/zulfikars08/sharing-vision-frontend',
       backendGithubUrl: 'https://github.com/zulfikars08/sharing-vision-backend',
       problem: 'Editorial teams need a simple workflow to manage article drafts, published content, and trashed posts without mixing presentation and data concerns.',
@@ -39,12 +41,14 @@ const rawProjects = {
       role: 'Full Stack Developer responsible for frontend, REST API, database schema, validation, testing, CI, documentation, and deployment.',
       techStack: ['Vue 3', 'TypeScript', 'Vite', 'Tailwind CSS', 'Axios', 'Go', 'Chi', 'MySQL', 'REST API', 'Vercel'],
       keyFeatures: ['Article creation and editing', 'Publish and draft workflow', 'Published article preview', 'Status filtering', 'Pagination', 'Soft delete', 'Input validation', 'Responsive CMS interface'],
-      impact: 'Demonstrates a deployed full-stack CMS with clean frontend/backend separation, tested API behavior, and production-ready repository documentation.',
+      impact: 'Demonstrates a full-stack CMS implementation with separate frontend/backend repositories. The public frontend currently shows no published articles; a seeded backend demo is pending.',
       confidentiality: 'Public portfolio project. Source code is available in separate frontend and backend GitHub repositories.',
       categories: ['web', 'backend'],
       workflow: ['Create Article', 'Save Draft / Publish', 'Manage Posts', 'Preview Published Content'],
       screenshot: '/projects/article-cms.png',
-      status: 'Live',
+      screenshotWidth: 1280,
+      screenshotHeight: 577,
+      status: 'Demo unavailable — pending seeded backend',
       architecture: 'Vue 3 frontend communicates with a separate Go and Chi REST API backed by MySQL.',
       challenges: ['Keeping draft, published, and trashed states clear', 'Separating frontend presentation from API and persistence'],
     },
@@ -75,13 +79,14 @@ const rawProjects = {
         'Swagger API documentation',
       ],
       impact:
-        'Shows a deployed full-stack ERP workflow with clear invoice lifecycle, financial dashboard, and production-ready REST API documentation.',
+        'Implements a full-stack ERP workflow with invoice lifecycle, financial dashboard, and REST API documentation. The public demo login page is reachable; authenticated workflows have not been verified.',
       confidentiality:
         'Only repository-documented demo credentials are public; environment variables and private customer data are not exposed.',
       categories: ['web', 'backend', 'erp', 'saas'],
       workflow: ['Login', 'Manage Customers', 'Create Invoice', 'Review Dashboard'],
       screenshot: '/projects/mini-erp.png',
-      status: 'Deployment under maintenance',
+      liveDemoLabel: 'Live Demo — Login with demo account',
+      status: 'Demo login available — authentication and invoice workflows not verified',
       architecture: 'Next.js frontend communicates with a NestJS REST API using Prisma and PostgreSQL.',
       challenges: ['Modeling invoices with multiple items', 'Presenting invoice status and financial summaries clearly'],
     },
@@ -231,7 +236,6 @@ const rawProjects = {
       title: 'Sistem Manajemen Artikel',
       type: 'Proyek Portofolio',
       summary: 'Sistem manajemen artikel full-stack dengan repository frontend Vue.js dan REST API Go yang terpisah. Sistem mendukung pembuatan, pengeditan, publikasi, penyimpanan draf, pratinjau, paginasi, dan penghapusan lunak artikel.',
-      liveUrl: 'https://sharing-vision-frontend-silk.vercel.app/',
       githubUrl: 'https://github.com/zulfikars08/sharing-vision-frontend',
       backendGithubUrl: 'https://github.com/zulfikars08/sharing-vision-backend',
       problem: 'Tim editorial membutuhkan alur sederhana untuk mengelola draf, artikel terbit, dan artikel dalam sampah tanpa mencampur bagian tampilan dengan pengelolaan data.',
@@ -239,12 +243,14 @@ const rawProjects = {
       role: 'Full Stack Developer yang bertanggung jawab atas frontend, REST API, skema database, validasi, pengujian, CI, dokumentasi, dan deployment.',
       techStack: ['Vue 3', 'TypeScript', 'Vite', 'Tailwind CSS', 'Axios', 'Go', 'Chi', 'MySQL', 'REST API', 'Vercel'],
       keyFeatures: ['Pembuatan dan pengeditan artikel', 'Alur publikasi dan draf', 'Pratinjau artikel terbit', 'Filter status', 'Paginasi', 'Penghapusan lunak', 'Validasi input', 'Tampilan CMS responsif'],
-      impact: 'Menunjukkan CMS full-stack yang sudah online dengan pemisahan frontend dan backend yang jelas, perilaku API yang teruji, serta dokumentasi repository siap produksi.',
+      impact: 'Menunjukkan implementasi CMS full-stack dengan repository frontend dan backend terpisah. Frontend publik saat ini belum menampilkan artikel terbit; demo backend dengan data contoh masih disiapkan.',
       confidentiality: 'Proyek portofolio publik. Source code tersedia dalam repository GitHub frontend dan backend yang terpisah.',
       categories: ['web', 'backend'],
       workflow: ['Buat Artikel', 'Simpan Draf / Terbitkan', 'Kelola Artikel', 'Pratinjau Artikel Terbit'],
       screenshot: '/projects/article-cms.png',
-      status: 'Online',
+      screenshotWidth: 1280,
+      screenshotHeight: 577,
+      status: 'Demo belum tersedia — menunggu backend dengan data contoh',
       architecture: 'Frontend Vue 3 berkomunikasi dengan REST API Go dan Chi terpisah yang menggunakan MySQL.',
       challenges: ['Menjaga state draf, terbit, dan sampah tetap jelas', 'Memisahkan tampilan frontend dari API dan penyimpanan'],
     },
@@ -275,13 +281,14 @@ const rawProjects = {
         'Dokumentasi Swagger API',
       ],
       impact:
-        'Menampilkan alur ERP full-stack yang sudah online dengan siklus invoice, dashboard keuangan, dan dokumentasi REST API siap produksi.',
+        'Mengimplementasikan alur ERP full-stack dengan siklus invoice, dashboard keuangan, dan dokumentasi REST API. Halaman login demo publik dapat diakses; alur setelah autentikasi belum diverifikasi.',
       confidentiality:
-        'Tidak ada kredensial, environment variable, atau data pelanggan pribadi yang dibuka.',
+        'Hanya kredensial akun demo yang didokumentasikan di repository yang bersifat publik; environment variable dan data pelanggan pribadi tidak dibuka.',
       categories: ['web', 'backend', 'erp', 'saas'],
       workflow: ['Masuk', 'Kelola Pelanggan', 'Buat Invoice', 'Tinjau Dashboard'],
       screenshot: '/projects/mini-erp.png',
-      status: 'Deployment sedang dalam pemeliharaan',
+      liveDemoLabel: 'Demo Langsung — Login dengan akun demo',
+      status: 'Halaman login demo tersedia — autentikasi dan alur invoice belum diverifikasi',
       architecture: 'Frontend Next.js berkomunikasi dengan REST API NestJS menggunakan Prisma dan PostgreSQL.',
       challenges: ['Memodelkan invoice dengan beberapa item', 'Menyajikan status invoice dan ringkasan keuangan dengan jelas'],
     },

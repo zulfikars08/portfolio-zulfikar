@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://mini-erp-invoicing.vercel.app",
+    "finalUrl": "https://mini-erp-invoicing.vercel.app/login",
+    "status": 200,
+    "elapsedMs": 3490,
+    "text": "MINI ERP INVOICING\n\nWelcome back\n\nSign in to manage your invoices and customers.\n\nDemo account\n\nadmin@example.com / password123\n\nEmail*\nEnter your account email address.\nPassword*\nShow\nEnter your password.\nSign in",
+    "prefilledEmail": true,
+    "prefilledPassword": true
+  },
+  {
+    "url": "https://sharing-vision-frontend-silk.vercel.app/",
+    "finalUrl": "https://sharing-vision-frontend-silk.vercel.app/posts",
+    "status": 200,
+    "elapsedMs": 18210,
+    "text": "CMS\nPosts\nPreview\nAll posts\n\nCreate and manage article content.\n\nAdd new\nPublished\nDrafts\nTrashed\n\nUnable to load posts. Retry",
+    "prefilledEmail": false,
+    "prefilledPassword": false
+  }
+]

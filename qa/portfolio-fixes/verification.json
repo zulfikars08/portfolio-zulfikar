@@ -1,0 +1,1370 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "started": "2026-11-27T09:49:59.036Z",
+  "checks": [
+    {
+      "name": "1920-en current Wistara",
+      "pass": true,
+      "evidence": "01\nSep 2026 – Present\nFull Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nSupporting ERPNext–CEISA customs integration and HR system planning.\n\nCoordinating AI-assisted development and translating business requirements into technical instructions\nVerifying document delivery and status in CEISA DEV\nInvestigating CEISA API documentation\nRunning UAT with ~10 Export-Import users\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "1920-en honest Wistara",
+      "pass": true,
+      "evidence": "01\nSep 2026 – Present\nFull Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nSupporting ERPNext–CEISA customs integration and HR system planning.\n\nCoordinating AI-assisted development and translating business requirements into technical instructions\nVerifying document delivery and status in CEISA DEV\nInvestigating CEISA API documentation\nRunning UAT with ~10 Export-Import users\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "1920-en ERPNext skills",
+      "pass": true
+    },
+    {
+      "name": "1920-en education",
+      "pass": true,
+      "evidence": "ACADEMIC BACKGROUND\n\nEducation\nUniversitas Bina Nusantara\n\nBachelor of Computer Science\n\nAug 2019 – Jul 2025\n\nGPA\n3.01 / 4.00\nThesis\nWebsite Rumah Kos Nur Residence (Laravel)"
+    },
+    {
+      "name": "1920-en phone text",
+      "pass": true
+    },
+    {
+      "name": "1920-en location",
+      "pass": true
+    },
+    {
+      "name": "1920-en availability",
+      "pass": true
+    },
+    {
+      "name": "1920-en meta locale",
+      "pass": true
+    },
+    {
+      "name": "1920-en unchanged title",
+      "pass": true
+    },
+    {
+      "name": "1920-en no obsolete stats",
+      "pass": true
+    },
+    {
+      "name": "1920-en anchor projects",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 104,
+        "headingTop": 232,
+        "headerBottom": 82,
+        "headingBottom": 328,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1920-en anchor experience",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 103.859375,
+        "headingTop": 231.859375,
+        "headerBottom": 82,
+        "headingBottom": 375.859375,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1920-en anchor skills",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 103.859375,
+        "headingTop": 231.859375,
+        "headerBottom": 82,
+        "headingBottom": 327.859375,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1920-en anchor about",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 103.859375,
+        "headingTop": 287.859375,
+        "headerBottom": 82,
+        "headingBottom": 431.859375,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1920-en anchor contact",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 103.859375,
+        "headingTop": 280.859375,
+        "headerBottom": 82,
+        "headingBottom": 328.859375,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1920-en no horizontal overflow",
+      "pass": true,
+      "evidence": {
+        "html": 0,
+        "body": 0,
+        "offenders": []
+      }
+    },
+    {
+      "name": "1920-en empty form validation",
+      "pass": true
+    },
+    {
+      "name": "1920-id current Wistara",
+      "pass": true,
+      "evidence": "01\nSep 2026 – Sekarang\nFull Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nMendukung integrasi kepabeanan ERPNext–CEISA dan perencanaan sistem HR.\n\nMengoordinasikan pengembangan berbantuan AI dan menerjemahkan kebutuhan bisnis menjadi instruksi teknis\nMemverifikasi pengiriman dan status dokumen di CEISA DEV\nMenelusuri dokumentasi API CEISA\nMenjalankan UAT bersama ~10 pengguna Ekspor-Impor\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "1920-id honest Wistara",
+      "pass": true,
+      "evidence": "01\nSep 2026 – Sekarang\nFull Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nMendukung integrasi kepabeanan ERPNext–CEISA dan perencanaan sistem HR.\n\nMengoordinasikan pengembangan berbantuan AI dan menerjemahkan kebutuhan bisnis menjadi instruksi teknis\nMemverifikasi pengiriman dan status dokumen di CEISA DEV\nMenelusuri dokumentasi API CEISA\nMenjalankan UAT bersama ~10 pengguna Ekspor-Impor\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "1920-id ERPNext skills",
+      "pass": true
+    },
+    {
+      "name": "1920-id education",
+      "pass": true,
+      "evidence": "LATAR BELAKANG AKADEMIK\n\nPendidikan\nUniversitas Bina Nusantara\n\nBachelor of Computer Science\n\nAgu 2019 – Jul 2025\n\nIPK\n3.01 / 4.00\nSkripsi\nWebsite Rumah Kos Nur Residence (Laravel)"
+    },
+    {
+      "name": "1920-id phone text",
+      "pass": true
+    },
+    {
+      "name": "1920-id location",
+      "pass": true
+    },
+    {
+      "name": "1920-id availability",
+      "pass": true
+    },
+    {
+      "name": "1920-id meta locale",
+      "pass": true
+    },
+    {
+      "name": "1920-id unchanged title",
+      "pass": true
+    },
+    {
+      "name": "1920-id no obsolete stats",
+      "pass": true
+    },
+    {
+      "name": "1920-id anchor projects",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 104,
+        "headingTop": 232,
+        "headerBottom": 82,
+        "headingBottom": 328,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1920-id anchor experience",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 103.859375,
+        "headingTop": 231.859375,
+        "headerBottom": 82,
+        "headingBottom": 327.859375,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1920-id anchor skills",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 103.859375,
+        "headingTop": 231.859375,
+        "headerBottom": 82,
+        "headingBottom": 327.859375,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1920-id anchor about",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 103.859375,
+        "headingTop": 287.859375,
+        "headerBottom": 82,
+        "headingBottom": 431.859375,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1920-id anchor contact",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 103.859375,
+        "headingTop": 280.859375,
+        "headerBottom": 82,
+        "headingBottom": 328.859375,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1920-id no horizontal overflow",
+      "pass": true,
+      "evidence": {
+        "html": 0,
+        "body": 0,
+        "offenders": []
+      }
+    },
+    {
+      "name": "1920-id empty form validation",
+      "pass": true
+    },
+    {
+      "name": "1233-en current Wistara",
+      "pass": true,
+      "evidence": "01\nSep 2026 – Present\nFull Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nSupporting ERPNext–CEISA customs integration and HR system planning.\n\nCoordinating AI-assisted development and translating business requirements into technical instructions\nVerifying document delivery and status in CEISA DEV\nInvestigating CEISA API documentation\nRunning UAT with ~10 Export-Import users\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "1233-en honest Wistara",
+      "pass": true,
+      "evidence": "01\nSep 2026 – Present\nFull Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nSupporting ERPNext–CEISA customs integration and HR system planning.\n\nCoordinating AI-assisted development and translating business requirements into technical instructions\nVerifying document delivery and status in CEISA DEV\nInvestigating CEISA API documentation\nRunning UAT with ~10 Export-Import users\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "1233-en ERPNext skills",
+      "pass": true
+    },
+    {
+      "name": "1233-en education",
+      "pass": true,
+      "evidence": "ACADEMIC BACKGROUND\n\nEducation\nUniversitas Bina Nusantara\n\nBachelor of Computer Science\n\nAug 2019 – Jul 2025\n\nGPA\n3.01 / 4.00\nThesis\nWebsite Rumah Kos Nur Residence (Laravel)"
+    },
+    {
+      "name": "1233-en phone text",
+      "pass": true
+    },
+    {
+      "name": "1233-en location",
+      "pass": true
+    },
+    {
+      "name": "1233-en availability",
+      "pass": true
+    },
+    {
+      "name": "1233-en meta locale",
+      "pass": true
+    },
+    {
+      "name": "1233-en unchanged title",
+      "pass": true
+    },
+    {
+      "name": "1233-en no obsolete stats",
+      "pass": true
+    },
+    {
+      "name": "1233-en anchor projects",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 104,
+        "headingTop": 232,
+        "headerBottom": 82,
+        "headingBottom": 328,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1233-en anchor experience",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 104.046875,
+        "headingTop": 232.046875,
+        "headerBottom": 82,
+        "headingBottom": 376.046875,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1233-en anchor skills",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 104.046875,
+        "headingTop": 232.046875,
+        "headerBottom": 82,
+        "headingBottom": 328.046875,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1233-en anchor about",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 104.046875,
+        "headingTop": 288.046875,
+        "headerBottom": 82,
+        "headingBottom": 432.046875,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1233-en anchor contact",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 104.046875,
+        "headingTop": 281.046875,
+        "headerBottom": 82,
+        "headingBottom": 329.046875,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1233-en no horizontal overflow",
+      "pass": true,
+      "evidence": {
+        "html": 0,
+        "body": 0,
+        "offenders": []
+      }
+    },
+    {
+      "name": "1233-en empty form validation",
+      "pass": true
+    },
+    {
+      "name": "1233-id current Wistara",
+      "pass": true,
+      "evidence": "01\nSep 2026 – Sekarang\nFull Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nMendukung integrasi kepabeanan ERPNext–CEISA dan perencanaan sistem HR.\n\nMengoordinasikan pengembangan berbantuan AI dan menerjemahkan kebutuhan bisnis menjadi instruksi teknis\nMemverifikasi pengiriman dan status dokumen di CEISA DEV\nMenelusuri dokumentasi API CEISA\nMenjalankan UAT bersama ~10 pengguna Ekspor-Impor\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "1233-id honest Wistara",
+      "pass": true,
+      "evidence": "01\nSep 2026 – Sekarang\nFull Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nMendukung integrasi kepabeanan ERPNext–CEISA dan perencanaan sistem HR.\n\nMengoordinasikan pengembangan berbantuan AI dan menerjemahkan kebutuhan bisnis menjadi instruksi teknis\nMemverifikasi pengiriman dan status dokumen di CEISA DEV\nMenelusuri dokumentasi API CEISA\nMenjalankan UAT bersama ~10 pengguna Ekspor-Impor\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "1233-id ERPNext skills",
+      "pass": true
+    },
+    {
+      "name": "1233-id education",
+      "pass": true,
+      "evidence": "LATAR BELAKANG AKADEMIK\n\nPendidikan\nUniversitas Bina Nusantara\n\nBachelor of Computer Science\n\nAgu 2019 – Jul 2025\n\nIPK\n3.01 / 4.00\nSkripsi\nWebsite Rumah Kos Nur Residence (Laravel)"
+    },
+    {
+      "name": "1233-id phone text",
+      "pass": true
+    },
+    {
+      "name": "1233-id location",
+      "pass": true
+    },
+    {
+      "name": "1233-id availability",
+      "pass": true
+    },
+    {
+      "name": "1233-id meta locale",
+      "pass": true
+    },
+    {
+      "name": "1233-id unchanged title",
+      "pass": true
+    },
+    {
+      "name": "1233-id no obsolete stats",
+      "pass": true
+    },
+    {
+      "name": "1233-id anchor projects",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 104,
+        "headingTop": 232,
+        "headerBottom": 82,
+        "headingBottom": 328,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1233-id anchor experience",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 104.0625,
+        "headingTop": 232.0625,
+        "headerBottom": 82,
+        "headingBottom": 328.0625,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1233-id anchor skills",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 104.0625,
+        "headingTop": 232.0625,
+        "headerBottom": 82,
+        "headingBottom": 328.0625,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1233-id anchor about",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 104.0625,
+        "headingTop": 288.0625,
+        "headerBottom": 82,
+        "headingBottom": 432.0625,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1233-id anchor contact",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 104.0625,
+        "headingTop": 281.0625,
+        "headerBottom": 82,
+        "headingBottom": 329.0625,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "1233-id no horizontal overflow",
+      "pass": true,
+      "evidence": {
+        "html": 0,
+        "body": 0,
+        "offenders": []
+      }
+    },
+    {
+      "name": "1233-id empty form validation",
+      "pass": true
+    },
+    {
+      "name": "390-en current Wistara",
+      "pass": true,
+      "evidence": "01\nSep 2026 – Present\nFull Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nSupporting ERPNext–CEISA customs integration and HR system planning.\n\nCoordinating AI-assisted development and translating business requirements into technical instructions\nVerifying document delivery and status in CEISA DEV\nInvestigating CEISA API documentation\nRunning UAT with ~10 Export-Import users\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "390-en honest Wistara",
+      "pass": true,
+      "evidence": "01\nSep 2026 – Present\nFull Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nSupporting ERPNext–CEISA customs integration and HR system planning.\n\nCoordinating AI-assisted development and translating business requirements into technical instructions\nVerifying document delivery and status in CEISA DEV\nInvestigating CEISA API documentation\nRunning UAT with ~10 Export-Import users\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "390-en ERPNext skills",
+      "pass": true
+    },
+    {
+      "name": "390-en education",
+      "pass": true,
+      "evidence": "ACADEMIC BACKGROUND\n\nEducation\nUniversitas Bina Nusantara\n\nBachelor of Computer Science\n\nAug 2019 – Jul 2025\n\nGPA\n3.01 / 4.00\nThesis\nWebsite Rumah Kos Nur Residence (Laravel)"
+    },
+    {
+      "name": "390-en phone text",
+      "pass": true
+    },
+    {
+      "name": "390-en location",
+      "pass": true
+    },
+    {
+      "name": "390-en availability",
+      "pass": true
+    },
+    {
+      "name": "390-en meta locale",
+      "pass": true
+    },
+    {
+      "name": "390-en unchanged title",
+      "pass": true
+    },
+    {
+      "name": "390-en no obsolete stats",
+      "pass": true
+    },
+    {
+      "name": "390-en anchor projects",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 103.859375,
+        "headingTop": 215.859375,
+        "headerBottom": 78,
+        "headingBottom": 323.859375,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "390-en menu closed projects",
+      "pass": true
+    },
+    {
+      "name": "390-en anchor experience",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 103.609375,
+        "headingTop": 215.609375,
+        "headerBottom": 78,
+        "headingBottom": 359.609375,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "390-en menu closed experience",
+      "pass": true
+    },
+    {
+      "name": "390-en anchor skills",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 103.609375,
+        "headingTop": 215.609375,
+        "headerBottom": 78,
+        "headingBottom": 323.609375,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "390-en menu closed skills",
+      "pass": true
+    },
+    {
+      "name": "390-en anchor about",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 103.609375,
+        "headingTop": 239.609375,
+        "headerBottom": 78,
+        "headingBottom": 383.609375,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "390-en menu closed about",
+      "pass": true
+    },
+    {
+      "name": "390-en anchor contact",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 103.609375,
+        "headingTop": 240.609375,
+        "headerBottom": 78,
+        "headingBottom": 312.609375,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "390-en menu closed contact",
+      "pass": true
+    },
+    {
+      "name": "390-en no horizontal overflow",
+      "pass": true,
+      "evidence": {
+        "html": 0,
+        "body": 0,
+        "offenders": []
+      }
+    },
+    {
+      "name": "390-en empty form validation",
+      "pass": true
+    },
+    {
+      "name": "390-en menu Escape",
+      "pass": true
+    },
+    {
+      "name": "390-en light theme",
+      "pass": true
+    },
+    {
+      "name": "390-id current Wistara",
+      "pass": true,
+      "evidence": "01\nSep 2026 – Sekarang\nFull Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nMendukung integrasi kepabeanan ERPNext–CEISA dan perencanaan sistem HR.\n\nMengoordinasikan pengembangan berbantuan AI dan menerjemahkan kebutuhan bisnis menjadi instruksi teknis\nMemverifikasi pengiriman dan status dokumen di CEISA DEV\nMenelusuri dokumentasi API CEISA\nMenjalankan UAT bersama ~10 pengguna Ekspor-Impor\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "390-id honest Wistara",
+      "pass": true,
+      "evidence": "01\nSep 2026 – Sekarang\nFull Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nMendukung integrasi kepabeanan ERPNext–CEISA dan perencanaan sistem HR.\n\nMengoordinasikan pengembangan berbantuan AI dan menerjemahkan kebutuhan bisnis menjadi instruksi teknis\nMemverifikasi pengiriman dan status dokumen di CEISA DEV\nMenelusuri dokumentasi API CEISA\nMenjalankan UAT bersama ~10 pengguna Ekspor-Impor\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "390-id ERPNext skills",
+      "pass": true
+    },
+    {
+      "name": "390-id education",
+      "pass": true,
+      "evidence": "LATAR BELAKANG AKADEMIK\n\nPendidikan\nUniversitas Bina Nusantara\n\nBachelor of Computer Science\n\nAgu 2019 – Jul 2025\n\nIPK\n3.01 / 4.00\nSkripsi\nWebsite Rumah Kos Nur Residence (Laravel)"
+    },
+    {
+      "name": "390-id phone text",
+      "pass": true
+    },
+    {
+      "name": "390-id location",
+      "pass": true
+    },
+    {
+      "name": "390-id availability",
+      "pass": true
+    },
+    {
+      "name": "390-id meta locale",
+      "pass": true
+    },
+    {
+      "name": "390-id unchanged title",
+      "pass": true
+    },
+    {
+      "name": "390-id no obsolete stats",
+      "pass": true
+    },
+    {
+      "name": "390-id anchor projects",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 104.46875,
+        "headingTop": 216.46875,
+        "headerBottom": 78,
+        "headingBottom": 324.46875,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "390-id menu closed projects",
+      "pass": true
+    },
+    {
+      "name": "390-id anchor experience",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 104.21875,
+        "headingTop": 216.21875,
+        "headerBottom": 78,
+        "headingBottom": 324.21875,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "390-id menu closed experience",
+      "pass": true
+    },
+    {
+      "name": "390-id anchor skills",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 104.21875,
+        "headingTop": 216.21875,
+        "headerBottom": 78,
+        "headingBottom": 324.21875,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "390-id menu closed skills",
+      "pass": true
+    },
+    {
+      "name": "390-id anchor about",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 104.21875,
+        "headingTop": 240.21875,
+        "headerBottom": 78,
+        "headingBottom": 420.21875,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "390-id menu closed about",
+      "pass": true
+    },
+    {
+      "name": "390-id anchor contact",
+      "pass": true,
+      "evidence": {
+        "sectionTop": 104.21875,
+        "headingTop": 241.21875,
+        "headerBottom": 78,
+        "headingBottom": 277.21875,
+        "viewport": 900,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "390-id menu closed contact",
+      "pass": true
+    },
+    {
+      "name": "390-id no horizontal overflow",
+      "pass": true,
+      "evidence": {
+        "html": 0,
+        "body": 0,
+        "offenders": []
+      }
+    },
+    {
+      "name": "390-id empty form validation",
+      "pass": true
+    },
+    {
+      "name": "390-id menu Escape",
+      "pass": true
+    },
+    {
+      "name": "390-id light theme",
+      "pass": true
+    },
+    {
+      "name": "exactly nine case studies",
+      "pass": true,
+      "evidence": [
+        "/projects/mini-erp-invoicing-system",
+        "/projects/pixelqueue",
+        "/projects/article-management-system",
+        "/projects/modular-erp-operations-platform",
+        "/projects/ecommerce-sales-mobile-app",
+        "/projects/warehouse-picking-delivery-app",
+        "/projects/multi-company-saas-builder",
+        "/projects/dynamic-internal-app-platform",
+        "/projects/boarding-house-management-system-nur-residence"
+      ]
+    },
+    {
+      "name": "/projects/mini-erp-invoicing-system en loads",
+      "pass": true,
+      "evidence": {
+        "route": "/projects/mini-erp-invoicing-system",
+        "locale": "en",
+        "status": 200,
+        "h1": "Mini ERP Invoicing System",
+        "brokenImages": [],
+        "live": [
+          {
+            "text": "Live Demo — Login with demo account",
+            "href": "https://mini-erp-invoicing.vercel.app/"
+          },
+          {
+            "text": "GitHub",
+            "href": "https://github.com/zulfikars08/mini-erp-invoicing"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ERP truthful label en",
+      "pass": true
+    },
+    {
+      "name": "/projects/mini-erp-invoicing-system internal /projects?lang=en",
+      "pass": true,
+      "evidence": 200
+    },
+    {
+      "name": "/projects/mini-erp-invoicing-system id loads",
+      "pass": true,
+      "evidence": {
+        "route": "/projects/mini-erp-invoicing-system",
+        "locale": "id",
+        "status": 200,
+        "h1": "Mini ERP Invoicing System",
+        "brokenImages": [],
+        "live": [
+          {
+            "text": "Demo Langsung — Login dengan akun demo",
+            "href": "https://mini-erp-invoicing.vercel.app/"
+          },
+          {
+            "text": "GitHub",
+            "href": "https://github.com/zulfikars08/mini-erp-invoicing"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ERP truthful label id",
+      "pass": true
+    },
+    {
+      "name": "/projects/mini-erp-invoicing-system internal /projects?lang=id",
+      "pass": true,
+      "evidence": 200
+    },
+    {
+      "name": "/projects/pixelqueue en loads",
+      "pass": true,
+      "evidence": {
+        "route": "/projects/pixelqueue",
+        "locale": "en",
+        "status": 200,
+        "h1": "PixelQueue",
+        "brokenImages": [],
+        "live": [
+          {
+            "text": "GitHub",
+            "href": "https://github.com/zulfikars08/image-processing-app"
+          }
+        ]
+      }
+    },
+    {
+      "name": "/projects/pixelqueue internal /projects?lang=en",
+      "pass": true,
+      "evidence": 200
+    },
+    {
+      "name": "/projects/pixelqueue id loads",
+      "pass": true,
+      "evidence": {
+        "route": "/projects/pixelqueue",
+        "locale": "id",
+        "status": 200,
+        "h1": "PixelQueue",
+        "brokenImages": [],
+        "live": [
+          {
+            "text": "GitHub",
+            "href": "https://github.com/zulfikars08/image-processing-app"
+          }
+        ]
+      }
+    },
+    {
+      "name": "/projects/pixelqueue internal /projects?lang=id",
+      "pass": true,
+      "evidence": 200
+    },
+    {
+      "name": "/projects/article-management-system en loads",
+      "pass": true,
+      "evidence": {
+        "route": "/projects/article-management-system",
+        "locale": "en",
+        "status": 200,
+        "h1": "Article Management System",
+        "brokenImages": [],
+        "live": [
+          {
+            "text": "GitHub",
+            "href": "https://github.com/zulfikars08/sharing-vision-frontend"
+          },
+          {
+            "text": "Backend GitHub",
+            "href": "https://github.com/zulfikars08/sharing-vision-backend"
+          }
+        ]
+      }
+    },
+    {
+      "name": "AMS hidden en",
+      "pass": true
+    },
+    {
+      "name": "AMS full screenshot en",
+      "pass": true,
+      "evidence": {
+        "fit": "contain",
+        "w": 1022,
+        "h": 461,
+        "nw": 1280,
+        "nh": 577
+      }
+    },
+    {
+      "name": "/projects/article-management-system internal /projects?lang=en",
+      "pass": true,
+      "evidence": 200
+    },
+    {
+      "name": "/projects/article-management-system id loads",
+      "pass": true,
+      "evidence": {
+        "route": "/projects/article-management-system",
+        "locale": "id",
+        "status": 200,
+        "h1": "Sistem Manajemen Artikel",
+        "brokenImages": [],
+        "live": [
+          {
+            "text": "GitHub",
+            "href": "https://github.com/zulfikars08/sharing-vision-frontend"
+          },
+          {
+            "text": "Backend GitHub",
+            "href": "https://github.com/zulfikars08/sharing-vision-backend"
+          }
+        ]
+      }
+    },
+    {
+      "name": "AMS hidden id",
+      "pass": true
+    },
+    {
+      "name": "AMS full screenshot id",
+      "pass": true,
+      "evidence": {
+        "fit": "contain",
+        "w": 1022,
+        "h": 461,
+        "nw": 1280,
+        "nh": 577
+      }
+    },
+    {
+      "name": "/projects/article-management-system internal /projects?lang=id",
+      "pass": true,
+      "evidence": 200
+    },
+    {
+      "name": "/projects/modular-erp-operations-platform en loads",
+      "pass": true,
+      "evidence": {
+        "route": "/projects/modular-erp-operations-platform",
+        "locale": "en",
+        "status": 200,
+        "h1": "Modular ERP & Operations Platform",
+        "brokenImages": [],
+        "live": []
+      }
+    },
+    {
+      "name": "/projects/modular-erp-operations-platform internal /projects?lang=en",
+      "pass": true,
+      "evidence": 200
+    },
+    {
+      "name": "/projects/modular-erp-operations-platform id loads",
+      "pass": true,
+      "evidence": {
+        "route": "/projects/modular-erp-operations-platform",
+        "locale": "id",
+        "status": 200,
+        "h1": "Platform ERP & Operasional Modular",
+        "brokenImages": [],
+        "live": []
+      }
+    },
+    {
+      "name": "/projects/modular-erp-operations-platform internal /projects?lang=id",
+      "pass": true,
+      "evidence": 200
+    },
+    {
+      "name": "/projects/ecommerce-sales-mobile-app en loads",
+      "pass": true,
+      "evidence": {
+        "route": "/projects/ecommerce-sales-mobile-app",
+        "locale": "en",
+        "status": 200,
+        "h1": "Ecommerce Sales Mobile App",
+        "brokenImages": [],
+        "live": []
+      }
+    },
+    {
+      "name": "/projects/ecommerce-sales-mobile-app internal /projects?lang=en",
+      "pass": true,
+      "evidence": 200
+    },
+    {
+      "name": "/projects/ecommerce-sales-mobile-app id loads",
+      "pass": true,
+      "evidence": {
+        "route": "/projects/ecommerce-sales-mobile-app",
+        "locale": "id",
+        "status": 200,
+        "h1": "Aplikasi Mobile Ecommerce Sales",
+        "brokenImages": [],
+        "live": []
+      }
+    },
+    {
+      "name": "/projects/ecommerce-sales-mobile-app internal /projects?lang=id",
+      "pass": true,
+      "evidence": 200
+    },
+    {
+      "name": "/projects/warehouse-picking-delivery-app en loads",
+      "pass": true,
+      "evidence": {
+        "route": "/projects/warehouse-picking-delivery-app",
+        "locale": "en",
+        "status": 200,
+        "h1": "Warehouse Picking & Delivery App",
+        "brokenImages": [],
+        "live": []
+      }
+    },
+    {
+      "name": "/projects/warehouse-picking-delivery-app internal /projects?lang=en",
+      "pass": true,
+      "evidence": 200
+    },
+    {
+      "name": "/projects/warehouse-picking-delivery-app id loads",
+      "pass": true,
+      "evidence": {
+        "route": "/projects/warehouse-picking-delivery-app",
+        "locale": "id",
+        "status": 200,
+        "h1": "Aplikasi Warehouse Picking & Delivery",
+        "brokenImages": [],
+        "live": []
+      }
+    },
+    {
+      "name": "/projects/warehouse-picking-delivery-app internal /projects?lang=id",
+      "pass": true,
+      "evidence": 200
+    },
+    {
+      "name": "/projects/multi-company-saas-builder en loads",
+      "pass": true,
+      "evidence": {
+        "route": "/projects/multi-company-saas-builder",
+        "locale": "en",
+        "status": 200,
+        "h1": "Multi-Company SaaS Builder",
+        "brokenImages": [],
+        "live": []
+      }
+    },
+    {
+      "name": "/projects/multi-company-saas-builder internal /projects?lang=en",
+      "pass": true,
+      "evidence": 200
+    },
+    {
+      "name": "/projects/multi-company-saas-builder id loads",
+      "pass": true,
+      "evidence": {
+        "route": "/projects/multi-company-saas-builder",
+        "locale": "id",
+        "status": 200,
+        "h1": "Multi-Company SaaS Builder",
+        "brokenImages": [],
+        "live": []
+      }
+    },
+    {
+      "name": "/projects/multi-company-saas-builder internal /projects?lang=id",
+      "pass": true,
+      "evidence": 200
+    },
+    {
+      "name": "/projects/dynamic-internal-app-platform en loads",
+      "pass": true,
+      "evidence": {
+        "route": "/projects/dynamic-internal-app-platform",
+        "locale": "en",
+        "status": 200,
+        "h1": "Dynamic Internal App Platform",
+        "brokenImages": [],
+        "live": []
+      }
+    },
+    {
+      "name": "/projects/dynamic-internal-app-platform internal /projects?lang=en",
+      "pass": true,
+      "evidence": 200
+    },
+    {
+      "name": "/projects/dynamic-internal-app-platform id loads",
+      "pass": true,
+      "evidence": {
+        "route": "/projects/dynamic-internal-app-platform",
+        "locale": "id",
+        "status": 200,
+        "h1": "Dynamic Internal App Platform",
+        "brokenImages": [],
+        "live": []
+      }
+    },
+    {
+      "name": "/projects/dynamic-internal-app-platform internal /projects?lang=id",
+      "pass": true,
+      "evidence": 200
+    },
+    {
+      "name": "/projects/boarding-house-management-system-nur-residence en loads",
+      "pass": true,
+      "evidence": {
+        "route": "/projects/boarding-house-management-system-nur-residence",
+        "locale": "en",
+        "status": 200,
+        "h1": "Boarding House Management System / Nur Residence",
+        "brokenImages": [],
+        "live": []
+      }
+    },
+    {
+      "name": "/projects/boarding-house-management-system-nur-residence internal /projects?lang=en",
+      "pass": true,
+      "evidence": 200
+    },
+    {
+      "name": "/projects/boarding-house-management-system-nur-residence id loads",
+      "pass": true,
+      "evidence": {
+        "route": "/projects/boarding-house-management-system-nur-residence",
+        "locale": "id",
+        "status": 200,
+        "h1": "Boarding House Management System / Nur Residence",
+        "brokenImages": [],
+        "live": []
+      }
+    },
+    {
+      "name": "/projects/boarding-house-management-system-nur-residence internal /projects?lang=id",
+      "pass": true,
+      "evidence": 200
+    },
+    {
+      "name": "CV unchanged download",
+      "pass": true,
+      "evidence": {
+        "status": 200,
+        "sha256": "d70841436c74ced3f9fb3fe9d2ccd19318c8a9e57caca4ef31d11d430b37fa3a"
+      }
+    },
+    {
+      "name": "no browser exceptions",
+      "pass": true,
+      "evidence": []
+    }
+  ],
+  "routes": [
+    {
+      "route": "/projects/mini-erp-invoicing-system",
+      "locale": "en",
+      "status": 200,
+      "h1": "Mini ERP Invoicing System",
+      "brokenImages": [],
+      "live": [
+        {
+          "text": "Live Demo — Login with demo account",
+          "href": "https://mini-erp-invoicing.vercel.app/"
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/zulfikars08/mini-erp-invoicing"
+        }
+      ]
+    },
+    {
+      "route": "/projects/mini-erp-invoicing-system",
+      "locale": "id",
+      "status": 200,
+      "h1": "Mini ERP Invoicing System",
+      "brokenImages": [],
+      "live": [
+        {
+          "text": "Demo Langsung — Login dengan akun demo",
+          "href": "https://mini-erp-invoicing.vercel.app/"
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/zulfikars08/mini-erp-invoicing"
+        }
+      ]
+    },
+    {
+      "route": "/projects/pixelqueue",
+      "locale": "en",
+      "status": 200,
+      "h1": "PixelQueue",
+      "brokenImages": [],
+      "live": [
+        {
+          "text": "GitHub",
+          "href": "https://github.com/zulfikars08/image-processing-app"
+        }
+      ]
+    },
+    {
+      "route": "/projects/pixelqueue",
+      "locale": "id",
+      "status": 200,
+      "h1": "PixelQueue",
+      "brokenImages": [],
+      "live": [
+        {
+          "text": "GitHub",
+          "href": "https://github.com/zulfikars08/image-processing-app"
+        }
+      ]
+    },
+    {
+      "route": "/projects/article-management-system",
+      "locale": "en",
+      "status": 200,
+      "h1": "Article Management System",
+      "brokenImages": [],
+      "live": [
+        {
+          "text": "GitHub",
+          "href": "https://github.com/zulfikars08/sharing-vision-frontend"
+        },
+        {
+          "text": "Backend GitHub",
+          "href": "https://github.com/zulfikars08/sharing-vision-backend"
+        }
+      ]
+    },
+    {
+      "route": "/projects/article-management-system",
+      "locale": "id",
+      "status": 200,
+      "h1": "Sistem Manajemen Artikel",
+      "brokenImages": [],
+      "live": [
+        {
+          "text": "GitHub",
+          "href": "https://github.com/zulfikars08/sharing-vision-frontend"
+        },
+        {
+          "text": "Backend GitHub",
+          "href": "https://github.com/zulfikars08/sharing-vision-backend"
+        }
+      ]
+    },
+    {
+      "route": "/projects/modular-erp-operations-platform",
+      "locale": "en",
+      "status": 200,
+      "h1": "Modular ERP & Operations Platform",
+      "brokenImages": [],
+      "live": []
+    },
+    {
+      "route": "/projects/modular-erp-operations-platform",
+      "locale": "id",
+      "status": 200,
+      "h1": "Platform ERP & Operasional Modular",
+      "brokenImages": [],
+      "live": []
+    },
+    {
+      "route": "/projects/ecommerce-sales-mobile-app",
+      "locale": "en",
+      "status": 200,
+      "h1": "Ecommerce Sales Mobile App",
+      "brokenImages": [],
+      "live": []
+    },
+    {
+      "route": "/projects/ecommerce-sales-mobile-app",
+      "locale": "id",
+      "status": 200,
+      "h1": "Aplikasi Mobile Ecommerce Sales",
+      "brokenImages": [],
+      "live": []
+    },
+    {
+      "route": "/projects/warehouse-picking-delivery-app",
+      "locale": "en",
+      "status": 200,
+      "h1": "Warehouse Picking & Delivery App",
+      "brokenImages": [],
+      "live": []
+    },
+    {
+      "route": "/projects/warehouse-picking-delivery-app",
+      "locale": "id",
+      "status": 200,
+      "h1": "Aplikasi Warehouse Picking & Delivery",
+      "brokenImages": [],
+      "live": []
+    },
+    {
+      "route": "/projects/multi-company-saas-builder",
+      "locale": "en",
+      "status": 200,
+      "h1": "Multi-Company SaaS Builder",
+      "brokenImages": [],
+      "live": []
+    },
+    {
+      "route": "/projects/multi-company-saas-builder",
+      "locale": "id",
+      "status": 200,
+      "h1": "Multi-Company SaaS Builder",
+      "brokenImages": [],
+      "live": []
+    },
+    {
+      "route": "/projects/dynamic-internal-app-platform",
+      "locale": "en",
+      "status": 200,
+      "h1": "Dynamic Internal App Platform",
+      "brokenImages": [],
+      "live": []
+    },
+    {
+      "route": "/projects/dynamic-internal-app-platform",
+      "locale": "id",
+      "status": 200,
+      "h1": "Dynamic Internal App Platform",
+      "brokenImages": [],
+      "live": []
+    },
+    {
+      "route": "/projects/boarding-house-management-system-nur-residence",
+      "locale": "en",
+      "status": 200,
+      "h1": "Boarding House Management System / Nur Residence",
+      "brokenImages": [],
+      "live": []
+    },
+    {
+      "route": "/projects/boarding-house-management-system-nur-residence",
+      "locale": "id",
+      "status": 200,
+      "h1": "Boarding House Management System / Nur Residence",
+      "brokenImages": [],
+      "live": []
+    }
+  ],
+  "errors": [],
+  "finished": "2026-11-27T09:51:13.781Z"
+}

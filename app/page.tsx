@@ -5,6 +5,7 @@ import { About } from '@/components/About';
 
 import { Contact } from '@/components/Contact';
 import { ExperienceTimeline } from '@/components/ExperienceTimeline';
+import { Education } from '@/components/Education';
 import { FeaturedProjects } from '@/components/FeaturedProjects';
 import { Hero } from '@/components/Hero';
 import { Navbar } from '@/components/Navbar';
@@ -40,6 +41,9 @@ export default function Home() {
 
   return (
     <>
+      <meta name="description" content={t.seo.description} />
+      <meta property="og:description" content={t.seo.description} />
+      <meta name="twitter:description" content={t.seo.description} />
       <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-cyan-300 focus:px-4 focus:py-3 focus:font-bold focus:text-slate-950">
         {locale === 'id' ? 'Lewati ke konten utama' : 'Skip to main content'}
       </a>
@@ -49,6 +53,7 @@ export default function Home() {
         <Hero t={t.hero} theme={theme} />
         <FeaturedProjects t={t.projects} locale={locale} theme={theme} />
         <ExperienceTimeline t={t.experience} locale={locale} theme={theme} />
+        <Education locale={locale} theme={theme} />
         <Skills t={t.skills} theme={theme} locale={locale} />
         <About t={t.about} theme={theme} />
         <SelectedConfidentialProjects locale={locale} theme={theme} />

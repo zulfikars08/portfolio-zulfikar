@@ -3,7 +3,10 @@ export type Locale = 'en' | 'id';
 export const dictionary = {
   en: {
     nav: { about: 'About', skills: 'Skills', experience: 'Experience', projects: 'Projects', services: 'What I Build', contact: 'Contact', hire: 'Hire Me' },
+    seo: { description: 'Portfolio of Zulfikar Airlangga Siswanto, Full Stack Developer in Jakarta Timur, Jakarta, Indonesia. Business systems, ERPNext–CEISA integration, REST APIs, and web and mobile projects.' },
     hero: {
+      location: 'Jakarta Timur, Jakarta, Indonesia',
+      availability: 'Available from 7 December 2026',
       badge: 'Full Stack Developer / Programmer',
       name: 'Zulfikar Airlangga Siswanto',
       headline:
@@ -74,8 +77,8 @@ export const dictionary = {
       eyebrow: 'Contact',
       title: 'Interested in working together?',
       description:
-        'I’m currently open to full-time opportunities as a Full Stack Developer, Frontend Developer, or Backend Developer.',
-      availability: 'Email contact is active — use the form below or message me on WhatsApp for a faster response.',
+        'Available from 7 December 2026 (2 weeks’ notice).',
+      availability: 'Email me at zulfikarsiswanto@gmail.com.',
       formTitle: 'Send me a message',
       formDescription: 'Your message will be delivered directly to my email inbox.',
       labels: { name: 'Name', email: 'Email', subject: 'Subject', message: 'Message' },
@@ -103,7 +106,10 @@ export const dictionary = {
   },
   id: {
     nav: { about: 'Tentang', skills: 'Keahlian', experience: 'Pengalaman', projects: 'Proyek', services: 'Yang Bisa Dibuat', contact: 'Kontak', hire: 'Rekrut Saya' },
+    seo: { description: 'Portofolio Zulfikar Airlangga Siswanto, Full Stack Developer di Jakarta Timur, Jakarta, Indonesia. Sistem bisnis, integrasi ERPNext–CEISA, REST API, serta proyek web dan mobile.' },
     hero: {
+      location: 'Jakarta Timur, Jakarta, Indonesia',
+      availability: 'Tersedia mulai 7 Desember 2026',
       badge: 'Full Stack Developer / Programmer',
       name: 'Zulfikar Airlangga Siswanto',
       headline:
@@ -174,8 +180,8 @@ export const dictionary = {
       eyebrow: 'Kontak',
       title: 'Tertarik bekerja sama?',
       description:
-        'Saya saat ini terbuka untuk peluang kerja penuh waktu sebagai Full Stack Developer, Frontend Developer, atau Backend Developer.',
-      availability: 'Email contact aktif — gunakan form di bawah atau hubungi saya lewat WhatsApp untuk respons lebih cepat.',
+        'Tersedia mulai 7 Desember 2026 (masa pemberitahuan 2 minggu).',
+      availability: 'Kirim email ke zulfikarsiswanto@gmail.com.',
       formTitle: 'Kirim pesan ke saya',
       formDescription: 'Pesan kamu akan langsung dikirim ke inbox email saya.',
       labels: { name: 'Nama', email: 'Email', subject: 'Subjek', message: 'Pesan' },

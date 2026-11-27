@@ -5,7 +5,7 @@
     "start": "next start",
     "lint": "tsc --noEmit",
     "typecheck": "tsc --noEmit",
-    "test": "node --experimental-strip-types tests/projects.test.ts"
+    "test": "node --experimental-strip-types tests/projects.test.ts && node --experimental-strip-types tests/content.test.ts && node --experimental-strip-types tests/contact-content.test.ts"
   },
   "dependencies": {
     "next": "16.2.12",

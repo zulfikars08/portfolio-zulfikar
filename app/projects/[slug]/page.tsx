@@ -9,9 +9,11 @@ export function generateStaticParams() {
   return projects.en.map((project) => ({ slug: projectSlug(project.title) }));
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+export async function generateMetadata({ params, searchParams }: { params: Promise<{ slug: string }>; searchParams: Promise<{ lang?: string }> }): Promise<Metadata> {
   const { slug } = await params;
-  const project = projects.en.find((item) => projectSlug(item.title) === slug);
+  const locale = (await searchParams).lang === 'id' ? 'id' : 'en';
+  const index = projects.en.findIndex((item) => projectSlug(item.title) === slug);
+  const project = index < 0 ? undefined : projects[locale][index];
   return project ? {
     title: `${project.title} | Zulfikar`,
     description: project.summary,
@@ -50,11 +52,11 @@ export default async function ProjectDetail({ params, searchParams }: { params: 
 
         {project.demoVideo ? <video controls preload="metadata" className="mt-8 aspect-video w-full rounded-md border border-white/15 object-cover"><source src={project.demoVideo} /></video>
           : project.demoGif ? <Image unoptimized src={project.demoGif} alt={`${project.title} demo`} width={1280} height={720} priority className="mt-8 aspect-video w-full rounded-md border border-white/15 object-cover" />
-          : project.screenshot ? <Image src={project.screenshot} alt={`${project.title} application screenshot`} width={1280} height={720} priority className="mt-8 aspect-video w-full rounded-md border border-white/15 object-cover object-top" />
+          : project.screenshot ? <Image src={project.screenshot} alt={`${project.title} application screenshot`} width={project.screenshotWidth ?? 1280} height={project.screenshotHeight ?? 720} priority className="mt-8 h-auto w-full rounded-md border border-white/15 object-contain" />
           : <div className="mt-8 rounded-md border border-white/15 bg-slate-900 p-6"><h2 className="font-black text-cyan-200">{isId ? 'Alur Abstrak' : 'Abstract Workflow'}</h2><ol className="mt-4 grid gap-3 sm:grid-cols-4">{project.workflow.map((step, i) => <li key={step} className="border-l border-cyan-400 p-3"><b>{i + 1}.</b> {step}</li>)}</ol></div>}
 
         <div className="mt-8 flex flex-wrap gap-3">
-          {project.liveUrl && project.status === 'Live' ? <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="rounded-xl bg-cyan-300 px-5 py-3 font-bold text-slate-950">Live Demo</a> : null}
+          {project.liveUrl && project.liveDemoLabel ? <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="rounded-xl bg-cyan-300 px-5 py-3 font-bold text-slate-950">{project.liveDemoLabel}</a> : null}
           {project.githubUrl ? <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="rounded-xl border border-white/20 px-5 py-3 font-bold">GitHub</a> : null}
           {project.backendGithubUrl ? <a href={project.backendGithubUrl} target="_blank" rel="noopener noreferrer" className="rounded-xl border border-white/20 px-5 py-3 font-bold">Backend GitHub</a> : null}
         </div>

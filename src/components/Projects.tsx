@@ -101,7 +101,7 @@ export function Projects({ t, locale, theme }: { t: ProjectsText; locale: Locale
                       ))}
                     </div>
                     <div className="mt-7 flex flex-wrap gap-3">
-                      {project.liveUrl && project.status === 'Live' ? (
+                      {project.liveUrl && project.liveDemoLabel ? (
                         <a
                           id={`live-demo-${index + 1}-link`}
                           href={project.liveUrl}
@@ -109,7 +109,7 @@ export function Projects({ t, locale, theme }: { t: ProjectsText; locale: Locale
                           rel="noopener noreferrer"
                           className="inline-flex rounded-2xl bg-gradient-to-r from-cyan-300 to-violet-400 px-5 py-3 text-sm font-black text-slate-950 transition hover:-translate-y-1"
                         >
-                          {t.liveDemo}
+                          {project.liveDemoLabel}
                         </a>
                       ) : null}
                       {project.githubUrl ? (

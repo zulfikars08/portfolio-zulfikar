@@ -2,6 +2,8 @@ import Image from 'next/image';
 import zulfikarPhoto from '../../app/ZulfikarPhoto.jpeg';
 
 type HeroText = {
+  location: string;
+  availability: string;
   badge: string;
   name: string;
   headline: string;
@@ -31,6 +33,10 @@ export function Hero({ t, theme }: { t: HeroText; theme: 'dark' | 'light' }) {
             {t.headline}
           </h1>
           <p className={isDark ? 'mt-7 max-w-2xl text-lg leading-8 text-slate-300 max-[480px]:mt-5 max-[480px]:text-base max-[480px]:leading-[1.65]' : 'mt-7 max-w-2xl text-lg leading-8 text-slate-700 max-[480px]:mt-5 max-[480px]:text-base max-[480px]:leading-[1.65]'}>{t.description}</p>
+          <div className="mt-5 space-y-1 text-sm leading-6">
+            <p>{t.location}</p>
+            <p className={isDark ? 'font-semibold text-emerald-300' : 'font-semibold text-emerald-700'}>{t.availability}</p>
+          </div>
           <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:flex-wrap max-[480px]:grid max-[480px]:grid-cols-2 max-[480px]:gap-3 max-[480px]:mt-7 max-[374px]:grid-cols-1">
             <a id="view-projects-button" href="#projects" aria-label={t.viewProjects} className="group inline-flex min-h-11 items-center justify-center rounded-md bg-emerald-400 px-6 py-4 font-bold text-slate-950 transition hover:bg-emerald-300 max-[480px]:col-span-2 max-[374px]:col-span-1">
               {t.viewProjects}<span className="ml-2 transition group-hover:translate-x-1">→</span>

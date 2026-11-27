@@ -92,12 +92,15 @@ export function Navbar({ t, locale, setLocale, theme, setTheme }: NavbarProps) {
   const toggleLabel = locale === 'id' ? (open ? 'Tutup menu' : 'Buka menu') : open ? 'Close menu' : 'Open menu';
 
   const navigateTo = (sectionId: string) => {
-    document.getElementById(sectionId)?.scrollIntoView({
-      behavior: 'smooth',
-      block: 'start',
-    });
-    window.history.replaceState(null, '', `#${sectionId}`);
     setOpen(false);
+    window.history.replaceState(null, '', `#${sectionId}`);
+    // Wait for the mobile menu to release the body scroll lock first.
+    requestAnimationFrame(() => {
+      document.getElementById(sectionId)?.scrollIntoView({
+        behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+        block: 'start',
+      });
+    });
   };
 
   return (

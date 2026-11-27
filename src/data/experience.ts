@@ -1,6 +1,20 @@
 export const experience = {
   en: [
     {
+      role: 'Full Stack Developer Staff',
+      company: 'PT Wistara Jaya Ananta',
+      period: 'Sep 2026 – Present',
+      location: 'Jakarta, Indonesia',
+      stack: ['ERPNext', 'REST API (CEISA integration)', 'Postman', 'Hermes Agent', 'ChatGPT', 'Claude Code', 'Cursor', 'Copilot'],
+      focus: 'Supporting ERPNext–CEISA customs integration and HR system planning.',
+      highlights: [
+        'Coordinating AI-assisted development and translating business requirements into technical instructions',
+        'Verifying document delivery and status in CEISA DEV',
+        'Investigating CEISA API documentation',
+        'Running UAT with ~10 Export-Import users',
+      ],
+    },
+    {
       role: 'Programmer',
       company: 'CV Seven Smarts Indonesia',
       period: 'Dec 2025 – Jun 2026',
@@ -18,6 +32,20 @@ export const experience = {
     },
   ],
   id: [
+    {
+      role: 'Full Stack Developer Staff',
+      company: 'PT Wistara Jaya Ananta',
+      period: 'Sep 2026 – Sekarang',
+      location: 'Jakarta, Indonesia',
+      stack: ['ERPNext', 'REST API (CEISA integration)', 'Postman', 'Hermes Agent', 'ChatGPT', 'Claude Code', 'Cursor', 'Copilot'],
+      focus: 'Mendukung integrasi kepabeanan ERPNext–CEISA dan perencanaan sistem HR.',
+      highlights: [
+        'Mengoordinasikan pengembangan berbantuan AI dan menerjemahkan kebutuhan bisnis menjadi instruksi teknis',
+        'Memverifikasi pengiriman dan status dokumen di CEISA DEV',
+        'Menelusuri dokumentasi API CEISA',
+        'Menjalankan UAT bersama ~10 pengguna Ekspor-Impor',
+      ],
+    },
     {
       role: 'Programmer',
       company: 'CV Seven Smarts Indonesia',

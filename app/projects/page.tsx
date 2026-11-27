@@ -20,6 +20,7 @@ export default async function ProjectIndex({ searchParams }: { searchParams: Pro
         <Link href={`/?lang=${locale}`} className="inline-flex min-h-11 items-center font-semibold text-emerald-400">← {isId ? 'Beranda' : 'Home'}</Link>
         <p className="mt-12 font-mono text-xs font-bold uppercase tracking-[.18em] text-emerald-400">{isId ? 'Portofolio proyek' : 'Project portfolio'}</p>
         <h1 className="mt-4 max-w-3xl text-4xl font-black tracking-[-.04em] sm:text-6xl">{isId ? 'Semua Proyek' : 'All Projects'}</h1>
+        <p className="mt-3 text-sm font-semibold text-slate-300">{projects[locale].length} {isId ? 'proyek' : 'projects'}</p>
         <p className="mt-5 max-w-3xl text-lg leading-8 text-slate-300">
           {isId ? 'Proyek publik ditampilkan lebih dahulu. Studi kasus profesional ditampilkan secara anonim untuk menjaga kerahasiaan.' : 'Public work appears first. Professional case studies are anonymized to protect confidential information.'}
         </p>
@@ -44,6 +45,7 @@ export default async function ProjectIndex({ searchParams }: { searchParams: Pro
                   {project.status ? <p className="mt-2 text-sm font-bold text-amber-200">{project.status}</p> : null}
                   <p className="mt-4 line-clamp-3 text-sm leading-6 text-slate-300">{project.summary}</p>
                   <div className="mt-5 flex flex-wrap gap-2">{project.techStack.slice(0, 6).map((tech) => <span key={tech} className="rounded-full bg-white/10 px-3 py-1.5 text-xs font-bold text-slate-200">{tech}</span>)}</div>
+                  {project.liveUrl && project.liveDemoLabel ? <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="mt-6 flex w-fit font-bold text-cyan-300">{project.liveDemoLabel}</a> : null}
                   <Link className="mt-6 inline-flex font-bold text-cyan-300" href={`/projects/${projectSlug(projects.en[index].title)}?lang=${locale}`}>{isId ? 'Baca studi kasus' : 'Read case study'} →</Link>
                 </div>
               </article>

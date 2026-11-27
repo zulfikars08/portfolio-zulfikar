@@ -1,0 +1,15 @@
+Portfolio fixes verification
+
+Source/config/lock fingerprint (SHA256 of source-manifest.sha256 bytes): c162db29ba1050c81522b72679895cef2a5fb7efcf4fff60dcf6e7af3a7d1040
+PASS: npm test (project assertions, six node:test content tests, contact content assertions).
+PASS: npm run typecheck.
+PASS: npm run build.
+PASS: production browser QA 161/161 checks, 18 localized case-study visits (9 unique routes), desktop widths 1920 and 1233, mobile width 390, EN/ID, mobile menu, anchors, no horizontal overflow, full AMS image, unchanged CV download.
+PASS: single production contact submission HTTP 200; user explicitly confirmed Inbox receipt. No further sends.
+PASS: Wistara first/current without coding claims, ERPNext skills, Education with Bachelor of Computer Science and GPA 3.01 / 4.00, location/visible phone/7 December 2026 availability, localized SEO.
+PASS: Mini ERP public root redirects to /login, HTTP 200, demo fields prefilled. Authentication not submitted or claimed tested.
+AMS: Live URL removed from portfolio in both languages. Public page currently reports Unable to load posts after loading; seed data, typo, and API delay require the separate frontend/backend repos and backend access. No external demo records changed.
+Project total is derived from the data: 9 each locale. Obsolete By the Numbers block does not exist in current source; no invented experience/study totals added.
+CV: user-supplied PDF already contains Wistara, degree, GPA and thesis; preserved byte-for-byte. No editable PDF source in repository.
+No certifications added. No package installs; package-lock.json unchanged.
+Warnings: existing Node module-type warning and stale Browserslist dataset; checks pass without dependency changes.
