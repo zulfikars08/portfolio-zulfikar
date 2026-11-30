@@ -1,0 +1,33 @@
+Portfolio lightweight redesign verification
+
+Source manifest SHA-256: c9352d6fd9928e6eb9a92d77fd74f234f622af0aa984b3e701fe33fd58ff1dd3
+Source manifest: source-manifest.sha256 (app/src/tests + existing config/manifest/lock)
+PASS npm test: projects checks, six content subtests, contact-content checks.
+PASS npm run typecheck -- --incremental false.
+PASS npm run build: 16/16 generated pages; production build.
+PASS git diff --check.
+PASS production browser: 413/413 checks; widths 1920, 1233, 768, 390; EN/ID; 18 case-route/locale combinations.
+PASS server-rendered hero visible without JavaScript.
+PASS Wistara current/honest, ERPNext skills, exact degree/GPA/TOEFL, location/phone/date.
+PASS all six section anchors measured below sticky header, locale toggle, filters, disclosure, mobile Escape/close.
+PASS all five Bolt Z assets served byte-for-byte, ZIP absent, new portrait 13,388 bytes, CV served byte-for-byte.
+PASS local intercepted contact failure preserves input; success clears input; zero real emails sent in redesign QA.
+Earlier one real email: HTTP 200 and user-confirmed Inbox receipt; see ../portfolio-fixes/contact-delivery.json. Mail handler unchanged.
+Mini ERP freshly inspected: root redirects /login, HTTP 200, demo account prefilled. No login/authenticated workflow tested.
+AMS freshly inspected: empty published list or failed API, after about 18 seconds. Live CTA hidden on cards/index/details. Backend/typo/latency require external repositories and deployment scope.
+Local unthrottled first-contentful-paint: 216ms; not a Lighthouse score or public-network guarantee.
+CV unchanged SHA-256: d70841436c74ced3f9fb3fe9d2ccd19318c8a9e57caca4ef31d11d430b37fa3a.
+package.json/package-lock.json unchanged; no dependencies added.
+Warnings: existing Node module-type warning; outdated Browserslist data. Non-blocking, no dependency churn.
+
+Run browser checks with installed Playwright, or PLAYWRIGHT_PATH pointing to its existing module:
+PLAYWRIGHT_PATH=/absolute/path/to/playwright node qa/redesign/verify.cjs
+PLAYWRIGHT_PATH=/absolute/path/to/playwright node qa/redesign/probes.cjs
+QA_BASE=https://www.zulfikarairlangga.my.id PLAYWRIGHT_PATH=/absolute/path/to/playwright node qa/redesign/verify.cjs
+
+Manual demo/interview walkthrough:
+Switch EN/ID; inspect current Wistara coordination/verification duties, not coding.
+Open Mini ERP login; distinguish verified login landing from untested invoice flows.
+Inspect all nine cases; explain public vs confidential work.
+Download unchanged CV; show degree/GPA/TOEFL.
+Use mobile menu and keyboard focus; inspect contact fields without sending duplicate test email.

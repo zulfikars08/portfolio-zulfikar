@@ -1,7 +1,6 @@
 'use client';
 
-import { FormEvent, useEffect, useMemo, useState } from 'react';
-import { SectionHeading } from './SectionHeading';
+import { FormEvent, useEffect, useState } from 'react';
 import type { Locale } from '@/data/dictionary';
 
 type ContactText = {
@@ -26,91 +25,84 @@ type ContactText = {
 
 type FormState = 'idle' | 'loading' | 'success' | 'error';
 
-const initialForm = {
-  name: '',
-  email: '',
-  subject: '',
-  message: '',
-};
+const initialForm = { name: '', email: '', subject: '', message: '' };
+type FieldName = keyof typeof initialForm;
 
-export function Contact({ t, theme, locale }: { t: ContactText; theme: 'dark' | 'light'; locale: Locale }) {
-  const isDark = theme === 'dark';
+export function Contact({ t, locale }: { t: ContactText; theme?: 'dark' | 'light'; locale: Locale }) {
   const [form, setForm] = useState(initialForm);
   const [status, setStatus] = useState<FormState>('idle');
   const [errorMessage, setErrorMessage] = useState('');
+  const [invalidField, setInvalidField] = useState<FieldName | null>(null);
 
   const contactLinks = [
-    { label: 'Email', href: 'mailto:zulfikarsiswanto@gmail.com', value: 'zulfikarsiswanto@gmail.com' },
+    { label: t.labels.email, id: 'email', href: 'mailto:zulfikarsiswanto@gmail.com', value: 'zulfikarsiswanto@gmail.com' },
+    { label: locale === 'id' ? 'Telepon' : 'Phone', id: 'phone', href: 'tel:+6281380930824', value: '+62 813-8093-0824' },
+    { label: 'GitHub', id: 'github', href: 'https://github.com/zulfikars08', value: 'github.com/zulfikars08' },
+    { label: 'LinkedIn', id: 'linkedin', href: 'https://www.linkedin.com/in/zulfikar-airlangga-siswanto-556a97160/', value: 'Zulfikar Airlangga Siswanto' },
     {
       label: 'WhatsApp',
+      id: 'whatsapp',
       href: `https://wa.me/6281380930824?text=${encodeURIComponent('Hello Zulfikar, I saw your portfolio and I would like to discuss a project or job opportunity with you.')}`,
-      value: '+62 813-8093-0824',
-    },
-    { label: 'GitHub', href: 'https://github.com/zulfikars08', value: 'github.com/zulfikars08' },
-    {
-      label: 'LinkedIn',
-      href: 'https://www.linkedin.com/in/zulfikar-airlangga-siswanto-556a97160/',
-      value: 'Zulfikar Airlangga Siswanto',
+      value: t.whatsapp,
     },
   ];
 
-  const inputClass = useMemo(
-    () =>
-      isDark
-        ? 'mt-2 w-full rounded-md border border-white/15 bg-slate-950 px-4 py-3 text-sm text-white outline-none transition placeholder:text-slate-500 focus:border-cyan-300'
-        : 'mt-2 w-full rounded-md border border-slate-300 bg-white px-4 py-3 text-sm text-slate-950 outline-none transition placeholder:text-slate-400 focus:border-cyan-600',
-    [isDark],
-  );
-
   useEffect(() => {
-    if (status !== 'success' && status !== 'error') {
-      return;
-    }
-
+    if (status !== 'success' && status !== 'error') return;
     const timeout = window.setTimeout(() => {
       setStatus('idle');
       setErrorMessage('');
+      setInvalidField(null);
     }, 5000);
-
     return () => window.clearTimeout(timeout);
   }, [status]);
 
+  function updateField(name: FieldName, value: string) {
+    setForm((current) => ({ ...current, [name]: value }));
+    if (invalidField === name) {
+      setInvalidField(null);
+      setErrorMessage('');
+      setStatus('idle');
+    }
+  }
+
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (status === 'loading') return;
     setStatus('idle');
     setErrorMessage('');
+    setInvalidField(null);
 
-    if (!form.name.trim() || !form.email.trim() || !form.subject.trim() || !form.message.trim()) {
+    function validationError(field: FieldName, message: string) {
       setStatus('error');
-      setErrorMessage(t.validation.required);
-      return;
+      setErrorMessage(message);
+      setInvalidField(field);
+      const input = event.currentTarget.elements.namedItem(field);
+      if (input instanceof HTMLInputElement || input instanceof HTMLTextAreaElement) input.focus();
     }
 
+    const emptyField = (Object.keys(initialForm) as FieldName[]).find((field) => !form[field].trim());
+    if (emptyField) {
+      validationError(emptyField, t.validation.required);
+      return;
+    }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) {
-      setStatus('error');
-      setErrorMessage(t.validation.invalidEmail);
+      validationError('email', t.validation.invalidEmail);
       return;
     }
-
     if (form.message.trim().length < 10) {
-      setStatus('error');
-      setErrorMessage(t.validation.shortMessage);
+      validationError('message', t.validation.shortMessage);
       return;
     }
 
     setStatus('loading');
-
     try {
       const response = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ ...form, locale, website: '' }),
       });
-
-      if (!response.ok) {
-        throw new Error(t.error);
-      }
-
+      if (!response.ok) throw new Error(t.error);
       setStatus('success');
       setForm(initialForm);
     } catch {
@@ -120,119 +112,93 @@ export function Contact({ t, theme, locale }: { t: ContactText; theme: 'dark' | 
   }
 
   return (
-    <section id="contact" className="px-4 py-20 sm:py-24">
-      <div className={isDark ? 'mx-auto max-w-7xl rounded-md border border-white/15 bg-slate-900 p-6 sm:p-10 lg:p-12' : 'mx-auto max-w-7xl rounded-md border border-slate-300 bg-white p-6 sm:p-10 lg:p-12'}>
-        <SectionHeading centered eyebrow={t.eyebrow} title={t.title} description={t.description} theme={theme} />
-
-        <div className={isDark ? 'mx-auto mb-8 flex max-w-3xl items-center gap-3 rounded-3xl border border-emerald-300/25 bg-emerald-400/10 px-5 py-4 text-sm font-bold text-emerald-100' : 'mx-auto mb-8 flex max-w-3xl items-center gap-3 rounded-3xl border border-emerald-300 bg-emerald-50 px-5 py-4 text-sm font-bold text-emerald-800'} role="status">
-          <span className="flex h-3 w-3 shrink-0 rounded-full bg-emerald-400 shadow-[0_0_20px_rgba(52,211,153,0.8)]" />
-          {t.availability}
-        </div>
-
-        <div className="grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
-          <form onSubmit={handleSubmit} className={isDark ? 'rounded-[2rem] border border-white/10 bg-slate-950/40 p-5 sm:p-7' : 'rounded-[2rem] border border-slate-200 bg-white/80 p-5 sm:p-7'} noValidate>
-            <input className="hidden" tabIndex={-1} autoComplete="off" name="website" aria-hidden="true" />
-            <div className="mb-6">
-              <h3 className={isDark ? 'text-2xl font-black text-white' : 'text-2xl font-black text-slate-950'}>{t.formTitle}</h3>
-              <p className={isDark ? 'mt-2 text-sm leading-6 text-slate-300' : 'mt-2 text-sm leading-6 text-slate-600'}>{t.formDescription}</p>
+    <section id="contact" className="section" aria-labelledby="contact-title">
+      <div className="container">
+        <div className="contact-grid">
+          <div className="contact-info">
+            <p className="eyebrow">{t.eyebrow}</p>
+            <h2 id="contact-title" className="section-title">{t.title}</h2>
+            <p className="section-copy">{t.description}</p>
+            <p className="muted">{t.availability}</p>
+            <div>
+              <h3>{locale === 'id' ? 'Lokasi' : 'Location'}</h3>
+              <p className="muted">Jakarta Timur, Jakarta, Indonesia</p>
             </div>
-
-            <div className="grid gap-5 sm:grid-cols-2">
-              <Field label={t.labels.name} id="contact-name" value={form.name} onChange={(value) => setForm((current) => ({ ...current, name: value }))} inputClass={inputClass} placeholder={t.placeholders.name} />
-              <Field label={t.labels.email} id="contact-email" type="email" value={form.email} onChange={(value) => setForm((current) => ({ ...current, email: value }))} inputClass={inputClass} placeholder={t.placeholders.email} />
-            </div>
-
-            <div className="mt-5">
-              <Field label={t.labels.subject} id="contact-subject" value={form.subject} onChange={(value) => setForm((current) => ({ ...current, subject: value }))} inputClass={inputClass} placeholder={t.placeholders.subject} />
-            </div>
-
-            <div className="mt-5">
-              <label htmlFor="contact-message" className={isDark ? 'text-sm font-bold text-slate-200' : 'text-sm font-bold text-slate-700'}>
-                {t.labels.message}
-              </label>
-              <textarea
-                id="contact-message"
-                name="message"
-                value={form.message}
-                onChange={(event) => setForm((current) => ({ ...current, message: event.target.value }))}
-                className={`${inputClass} min-h-36 resize-y`}
-                placeholder={t.placeholders.message}
-                required
-                minLength={10}
-              />
-            </div>
-
-            <button
-              id="contact-submit-button"
-              type="submit"
-              disabled={status === 'loading'}
-              className="mt-6 inline-flex w-full items-center justify-center rounded-md bg-cyan-400 px-6 py-4 font-black text-slate-950 transition hover:bg-cyan-300 disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
-            >
-              {status === 'loading' ? t.sending : t.submit}
-            </button>
-
-            {status === 'success' ? (
-              <p className="mt-4 rounded-2xl border border-emerald-300/30 bg-emerald-400/10 px-4 py-3 text-sm font-bold text-emerald-200" role="status">
-                {t.success}
-              </p>
-            ) : null}
-
-            {status === 'error' ? (
-              <p className="mt-4 rounded-2xl border border-rose-300/30 bg-rose-400/10 px-4 py-3 text-sm font-bold text-rose-200" role="alert">
-                {errorMessage || t.error}
-              </p>
-            ) : null}
-            <p className={isDark ? 'mt-4 text-xs leading-5 text-slate-400' : 'mt-4 text-xs leading-5 text-slate-600'}>{t.privacy}</p>
-          </form>
-
-          <aside className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
-            <h3 className={isDark ? 'sr-only text-white' : 'sr-only text-slate-950'}>{t.linksTitle}</h3>
+            <h3>{t.linksTitle}</h3>
             {contactLinks.map((link) => (
               <a
-                id={`contact-${link.label.toLowerCase()}-link`}
-                key={link.href}
+                id={`contact-${link.id}-link`}
+                key={link.id}
                 href={link.href}
                 target={link.href.startsWith('http') ? '_blank' : undefined}
                 rel={link.href.startsWith('http') ? 'noopener noreferrer' : undefined}
-                className={isDark ? 'group rounded-md border border-white/15 bg-slate-950 p-5 text-left transition hover:border-cyan-300/60' : 'group rounded-md border border-slate-300 bg-stone-50 p-5 text-left transition hover:border-cyan-600'}
+                className="contact-link"
               >
-                <span className={isDark ? 'text-xs font-black uppercase tracking-[0.2em] text-cyan-200' : 'text-xs font-black uppercase tracking-[0.2em] text-cyan-700'}>{link.label}</span>
-                <strong className={isDark ? 'mt-3 block break-words text-sm text-white' : 'mt-3 block break-words text-sm text-slate-950'}>{link.value}</strong>
-                <span className={isDark ? 'mt-3 inline-flex text-xs font-bold text-slate-400 transition group-hover:text-cyan-200' : 'mt-3 inline-flex text-xs font-bold text-slate-500 transition group-hover:text-cyan-700'}>
-                  {t.open} →
-                </span>
+                <span>{link.label}</span>
+                <strong>{link.value}</strong>
+                <span className="muted">{t.open}</span>
               </a>
             ))}
-          </aside>
+          </div>
+
+          <form onSubmit={handleSubmit} className="contact-form" noValidate aria-labelledby="contact-form-title" aria-busy={status === 'loading'}>
+            <input type="hidden" tabIndex={-1} autoComplete="off" name="website" aria-hidden="true" />
+            <div>
+              <h3 id="contact-form-title">{t.formTitle}</h3>
+              <p className="muted">{t.formDescription}</p>
+            </div>
+            <div className="form-grid">
+              {(['name', 'email', 'subject'] as const).map((name) => (
+                <div className="field" key={name} style={name === 'subject' ? { gridColumn: '1 / -1' } : undefined}>
+                  <label htmlFor={`contact-${name}`}>{t.labels[name]}</label>
+                  <input
+                    id={`contact-${name}`}
+                    name={name}
+                    type={name === 'email' ? 'email' : 'text'}
+                    autoComplete={name === 'subject' ? 'off' : name}
+                    value={form[name]}
+                    onChange={(event) => updateField(name, event.target.value)}
+                    placeholder={t.placeholders[name]}
+                    required
+                    aria-invalid={invalidField === name}
+                    aria-describedby={invalidField === name ? 'contact-feedback' : undefined}
+                  />
+                </div>
+              ))}
+            </div>
+            <div className="field">
+              <label htmlFor="contact-message">{t.labels.message}</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                autoComplete="off"
+                value={form.message}
+                onChange={(event) => updateField('message', event.target.value)}
+                placeholder={t.placeholders.message}
+                rows={6}
+                required
+                minLength={10}
+                aria-invalid={invalidField === 'message'}
+                aria-describedby={invalidField === 'message' ? 'contact-feedback' : undefined}
+              />
+            </div>
+            <button id="contact-submit-button" type="submit" disabled={status === 'loading'} className="button button-primary">
+              {status === 'loading' ? t.sending : t.submit}
+            </button>
+            <p
+              id="contact-feedback"
+              className={status === 'error' ? 'form-feedback form-error' : 'form-feedback'}
+              role="status"
+              aria-live="polite"
+              aria-atomic="true"
+              style={{ color: status === 'error' ? '#991b1b' : '#166534' }}
+            >
+              {status === 'success' ? t.success : status === 'error' ? errorMessage || t.error : status === 'loading' ? t.sending : ''}
+            </p>
+            <p className="muted">{t.privacy}</p>
+          </form>
         </div>
       </div>
     </section>
-  );
-}
-
-function Field({
-  label,
-  id,
-  value,
-  onChange,
-  inputClass,
-  placeholder,
-  type = 'text',
-}: {
-  label: string;
-  id: string;
-  value: string;
-  onChange: (value: string) => void;
-  inputClass: string;
-  placeholder: string;
-  type?: string;
-}) {
-  return (
-    <div>
-      <label htmlFor={id} className="text-sm font-bold text-inherit">
-        {label}
-      </label>
-      <input id={id} name={id.replace('contact-', '')} type={type} value={value} onChange={(event) => onChange(event.target.value)} className={inputClass} placeholder={placeholder} required />
-    </div>
   );
 }

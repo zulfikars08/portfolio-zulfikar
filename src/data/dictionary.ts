@@ -3,7 +3,7 @@ export type Locale = 'en' | 'id';
 export const dictionary = {
   en: {
     nav: { about: 'About', skills: 'Skills', experience: 'Experience', projects: 'Projects', services: 'What I Build', contact: 'Contact', hire: 'Hire Me' },
-    seo: { description: 'Portfolio of Zulfikar Airlangga Siswanto, Full Stack Developer in Jakarta Timur, Jakarta, Indonesia. Business systems, ERPNext–CEISA integration, REST APIs, and web and mobile projects.' },
+    seo: { description: 'Zulfikar Airlangga Siswanto, Full Stack Developer in Jakarta building business systems, ERPNext workflows, and REST APIs.' },
     hero: {
       location: 'Jakarta Timur, Jakarta, Indonesia',
       availability: 'Available from 7 December 2026',
@@ -106,7 +106,7 @@ export const dictionary = {
   },
   id: {
     nav: { about: 'Tentang', skills: 'Keahlian', experience: 'Pengalaman', projects: 'Proyek', services: 'Yang Bisa Dibuat', contact: 'Kontak', hire: 'Rekrut Saya' },
-    seo: { description: 'Portofolio Zulfikar Airlangga Siswanto, Full Stack Developer di Jakarta Timur, Jakarta, Indonesia. Sistem bisnis, integrasi ERPNext–CEISA, REST API, serta proyek web dan mobile.' },
+    seo: { description: 'Zulfikar Airlangga Siswanto, Full Stack Developer di Jakarta yang membangun sistem bisnis, alur ERPNext, dan REST API.' },
     hero: {
       location: 'Jakarta Timur, Jakarta, Indonesia',
       availability: 'Tersedia mulai 7 Desember 2026',

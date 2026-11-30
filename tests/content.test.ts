@@ -36,11 +36,17 @@ for (const locale of ['en', 'id'] as const) {
     assert.deepEqual(experience[locale].slice(1).map(({ company }) => company), ['CV Seven Smarts Indonesia', 'PT Menara Astra']);
   });
 
-  test(`${locale}: ERPNext appears only under additional experience`, () => {
-    const category = skills[locale].find(({ title }) => title === (locale === 'en' ? 'Additional Experience' : 'Pengalaman Tambahan'));
+  test(`${locale}: skills use four practical groups without adding or removing skills`, () => {
+    assert.deepEqual(skills[locale].map(({ title }) => title), locale === 'en'
+      ? ['Web Frameworks', 'Backend & Database', 'Tools', 'How I Work']
+      : ['Framework Web', 'Backend & Database', 'Alat', 'Cara Saya Bekerja']);
+    const category = skills[locale].find(({ title }) => title === (locale === 'en' ? 'Tools' : 'Alat'));
     assert.ok(category);
     assert.equal(category.items.filter((item) => item === 'ERPNext').length, 1);
-    assert.equal(skills[locale].filter(({ items }) => items.includes('ERPNext')).length, 1);
+    const actual = skills[locale].flatMap(({ items }) => items);
+    const expected = ['TypeScript', 'JavaScript', 'Next.js', 'React', 'Node.js', 'Laravel', 'PHP', 'PostgreSQL', 'MySQL', 'REST API', 'Vue 3', 'Angular', 'Go', 'NestJS', 'Fastify', 'Livewire', 'Flutter', 'Dart', 'Redis', 'BullMQ', 'ERPNext', 'Testing', 'CI/CD', 'Authentication', 'RBAC', 'API Integration', 'Database Modeling', 'Input Validation', 'Git', 'GitHub', 'GitLab CI', 'Docker', 'Nginx', 'AWS Cognito', 'AWS S3', 'Prisma', 'Postman', 'Jira'];
+    assert.deepEqual([...actual].sort(), expected.sort());
+    assert.equal(new Set(actual).size, actual.length);
   });
 
   test(`${locale}: education preserves the supplied degree, dates, GPA, and thesis title`, () => {
@@ -50,6 +56,10 @@ for (const locale of ['en', 'id'] as const) {
     assert.equal(entry.period, locale === 'en' ? 'Aug 2019 – Jul 2025' : 'Agu 2019 – Jul 2025');
     assert.equal(entry.gpaLabel, locale === 'en' ? 'GPA' : 'IPK');
     assert.equal(entry.gpa, '3.01 / 4.00');
+    assert.equal(entry.gpaValue, 3.01);
+    assert.equal(entry.gpaMax, 4);
+    assert.equal(entry.toeflLabel, 'TOEFL ITP');
+    assert.equal(entry.toefl, 547);
     assert.equal(entry.thesis, 'Website Rumah Kos Nur Residence (Laravel)');
     assert.ok(entry.eyebrow && entry.title && entry.thesisLabel);
     assert.doesNotMatch(JSON.stringify(entry), /Ilmu Komputer/);

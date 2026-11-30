@@ -1,0 +1,2223 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "checks": [
+    {
+      "name": "1920 en load",
+      "pass": true
+    },
+    {
+      "name": "1920 en title",
+      "pass": true
+    },
+    {
+      "name": "1920 en section order",
+      "pass": true
+    },
+    {
+      "name": "1920 en no theme toggle",
+      "pass": true
+    },
+    {
+      "name": "1920 en one metadata description",
+      "pass": true
+    },
+    {
+      "name": "1920 en localized metadata",
+      "pass": true,
+      "evidence": "Zulfikar Airlangga Siswanto, Full Stack Developer in Jakarta building business systems, ERPNext workflows, and REST APIs."
+    },
+    {
+      "name": "1920 en OG Bolt asset",
+      "pass": true
+    },
+    {
+      "name": "1920 en OG title",
+      "pass": true
+    },
+    {
+      "name": "1920 en icon link",
+      "pass": true
+    },
+    {
+      "name": "1920 en Apple link",
+      "pass": true
+    },
+    {
+      "name": "1920 en location",
+      "pass": true
+    },
+    {
+      "name": "1920 en phone",
+      "pass": true
+    },
+    {
+      "name": "1920 en correct dial string",
+      "pass": true
+    },
+    {
+      "name": "1920 en date",
+      "pass": true
+    },
+    {
+      "name": "1920 en hero visible",
+      "pass": true
+    },
+    {
+      "name": "1920 en only supplied portrait",
+      "pass": true,
+      "evidence": {
+        "url": "http://127.0.0.1:3100/_next/image?url=%2Fzulfikar.webp&w=384&q=75",
+        "complete": true,
+        "w": 320
+      }
+    },
+    {
+      "name": "1920 en current honest Wistara",
+      "pass": true,
+      "evidence": "Full Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nSep 2026 – Present\nWork & responsibilities\nSupporting ERPNext–CEISA customs integration and HR system planning.\nCoordinating AI-assisted development and translating business requirements into technical instructions\nVerifying document delivery and status in CEISA DEV\nInvestigating CEISA API documentation\nRunning UAT with ~10 Export-Import users\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "1920 en ERPNext skills",
+      "pass": true
+    },
+    {
+      "name": "1920 en degree",
+      "pass": true,
+      "evidence": "Education\n\nAug 2019 – Jul 2025\n\nUniversitas Bina Nusantara\n\nBachelor of Computer Science\n\nGPA\n3.01 / 4.00\nTOEFL ITP\n547\nThesis\nWebsite Rumah Kos Nur Residence (Laravel)"
+    },
+    {
+      "name": "1920 en GPA progress",
+      "pass": true
+    },
+    {
+      "name": "1920 en no certifications",
+      "pass": true
+    },
+    {
+      "name": "1920 en anchor about",
+      "pass": true,
+      "evidence": {
+        "top": 233.75,
+        "bottom": 329.75,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1920 en anchor experience",
+      "pass": true,
+      "evidence": {
+        "top": 202.8125,
+        "bottom": 250.8125,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1920 en anchor skills",
+      "pass": true,
+      "evidence": {
+        "top": 202.65625,
+        "bottom": 250.65625,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1920 en anchor projects",
+      "pass": true,
+      "evidence": {
+        "top": 203.453125,
+        "bottom": 251.453125,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1920 en anchor education",
+      "pass": true,
+      "evidence": {
+        "top": 202.71875,
+        "bottom": 250.71875,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1920 en anchor contact",
+      "pass": true,
+      "evidence": {
+        "top": 233,
+        "bottom": 329,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1920 en expands Seven Smarts",
+      "pass": true
+    },
+    {
+      "name": "1920 en collapses Seven Smarts",
+      "pass": true
+    },
+    {
+      "name": "1920 en nine case links",
+      "pass": true,
+      "evidence": 9
+    },
+    {
+      "name": "1920 en filter web",
+      "pass": true
+    },
+    {
+      "name": "1920 en filter integration",
+      "pass": true
+    },
+    {
+      "name": "1920 en integration scope",
+      "pass": true
+    },
+    {
+      "name": "1920 en filter all",
+      "pass": true
+    },
+    {
+      "name": "1920 en Mini ERP CTA",
+      "pass": true
+    },
+    {
+      "name": "1920 en AMS Live hidden",
+      "pass": true
+    },
+    {
+      "name": "1920 en required validation",
+      "pass": true
+    },
+    {
+      "name": "1920 en required fields",
+      "pass": true
+    },
+    {
+      "name": "1920 en no horizontal overflow",
+      "pass": true,
+      "evidence": {
+        "document": 0,
+        "body": 0
+      }
+    },
+    {
+      "name": "1920 en toggle works",
+      "pass": true
+    },
+    {
+      "name": "1920 en toggle URL",
+      "pass": true
+    },
+    {
+      "name": "1920 en locale survives reload",
+      "pass": true
+    },
+    {
+      "name": "1920 id load",
+      "pass": true
+    },
+    {
+      "name": "1920 id title",
+      "pass": true
+    },
+    {
+      "name": "1920 id section order",
+      "pass": true
+    },
+    {
+      "name": "1920 id no theme toggle",
+      "pass": true
+    },
+    {
+      "name": "1920 id one metadata description",
+      "pass": true
+    },
+    {
+      "name": "1920 id localized metadata",
+      "pass": true,
+      "evidence": "Zulfikar Airlangga Siswanto, Full Stack Developer di Jakarta yang membangun sistem bisnis, alur ERPNext, dan REST API."
+    },
+    {
+      "name": "1920 id OG Bolt asset",
+      "pass": true
+    },
+    {
+      "name": "1920 id OG title",
+      "pass": true
+    },
+    {
+      "name": "1920 id icon link",
+      "pass": true
+    },
+    {
+      "name": "1920 id Apple link",
+      "pass": true
+    },
+    {
+      "name": "1920 id location",
+      "pass": true
+    },
+    {
+      "name": "1920 id phone",
+      "pass": true
+    },
+    {
+      "name": "1920 id correct dial string",
+      "pass": true
+    },
+    {
+      "name": "1920 id date",
+      "pass": true
+    },
+    {
+      "name": "1920 id hero visible",
+      "pass": true
+    },
+    {
+      "name": "1920 id only supplied portrait",
+      "pass": true,
+      "evidence": {
+        "url": "http://127.0.0.1:3100/_next/image?url=%2Fzulfikar.webp&w=384&q=75",
+        "complete": true,
+        "w": 320
+      }
+    },
+    {
+      "name": "1920 id current honest Wistara",
+      "pass": true,
+      "evidence": "Full Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nSep 2026 – Sekarang\nPekerjaan & tanggung jawab\nMendukung integrasi kepabeanan ERPNext–CEISA dan perencanaan sistem HR.\nMengoordinasikan pengembangan berbantuan AI dan menerjemahkan kebutuhan bisnis menjadi instruksi teknis\nMemverifikasi pengiriman dan status dokumen di CEISA DEV\nMenelusuri dokumentasi API CEISA\nMenjalankan UAT bersama ~10 pengguna Ekspor-Impor\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "1920 id ERPNext skills",
+      "pass": true
+    },
+    {
+      "name": "1920 id degree",
+      "pass": true,
+      "evidence": "Pendidikan\n\nAgu 2019 – Jul 2025\n\nUniversitas Bina Nusantara\n\nBachelor of Computer Science\n\nIPK\n3.01 / 4.00\nTOEFL ITP\n547\nSkripsi\nWebsite Rumah Kos Nur Residence (Laravel)"
+    },
+    {
+      "name": "1920 id GPA progress",
+      "pass": true
+    },
+    {
+      "name": "1920 id no certifications",
+      "pass": true
+    },
+    {
+      "name": "1920 id anchor about",
+      "pass": true,
+      "evidence": {
+        "top": 233.34375,
+        "bottom": 329.34375,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1920 id anchor experience",
+      "pass": true,
+      "evidence": {
+        "top": 203.40625,
+        "bottom": 251.40625,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1920 id anchor skills",
+      "pass": true,
+      "evidence": {
+        "top": 203.25,
+        "bottom": 251.25,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1920 id anchor projects",
+      "pass": true,
+      "evidence": {
+        "top": 203.046875,
+        "bottom": 251.046875,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1920 id anchor education",
+      "pass": true,
+      "evidence": {
+        "top": 202.703125,
+        "bottom": 250.703125,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1920 id anchor contact",
+      "pass": true,
+      "evidence": {
+        "top": 233.984375,
+        "bottom": 281.984375,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1920 id expands Seven Smarts",
+      "pass": true
+    },
+    {
+      "name": "1920 id collapses Seven Smarts",
+      "pass": true
+    },
+    {
+      "name": "1920 id nine case links",
+      "pass": true,
+      "evidence": 9
+    },
+    {
+      "name": "1920 id filter web",
+      "pass": true
+    },
+    {
+      "name": "1920 id filter integration",
+      "pass": true
+    },
+    {
+      "name": "1920 id integration scope",
+      "pass": true
+    },
+    {
+      "name": "1920 id filter all",
+      "pass": true
+    },
+    {
+      "name": "1920 id Mini ERP CTA",
+      "pass": true
+    },
+    {
+      "name": "1920 id AMS Live hidden",
+      "pass": true
+    },
+    {
+      "name": "1920 id required validation",
+      "pass": true
+    },
+    {
+      "name": "1920 id required fields",
+      "pass": true
+    },
+    {
+      "name": "1920 id no horizontal overflow",
+      "pass": true,
+      "evidence": {
+        "document": 0,
+        "body": 0
+      }
+    },
+    {
+      "name": "1920 id toggle works",
+      "pass": true
+    },
+    {
+      "name": "1920 id toggle URL",
+      "pass": true
+    },
+    {
+      "name": "1920 id locale survives reload",
+      "pass": true
+    },
+    {
+      "name": "1233 en load",
+      "pass": true
+    },
+    {
+      "name": "1233 en title",
+      "pass": true
+    },
+    {
+      "name": "1233 en section order",
+      "pass": true
+    },
+    {
+      "name": "1233 en no theme toggle",
+      "pass": true
+    },
+    {
+      "name": "1233 en one metadata description",
+      "pass": true
+    },
+    {
+      "name": "1233 en localized metadata",
+      "pass": true,
+      "evidence": "Zulfikar Airlangga Siswanto, Full Stack Developer in Jakarta building business systems, ERPNext workflows, and REST APIs."
+    },
+    {
+      "name": "1233 en OG Bolt asset",
+      "pass": true
+    },
+    {
+      "name": "1233 en OG title",
+      "pass": true
+    },
+    {
+      "name": "1233 en icon link",
+      "pass": true
+    },
+    {
+      "name": "1233 en Apple link",
+      "pass": true
+    },
+    {
+      "name": "1233 en location",
+      "pass": true
+    },
+    {
+      "name": "1233 en phone",
+      "pass": true
+    },
+    {
+      "name": "1233 en correct dial string",
+      "pass": true
+    },
+    {
+      "name": "1233 en date",
+      "pass": true
+    },
+    {
+      "name": "1233 en hero visible",
+      "pass": true
+    },
+    {
+      "name": "1233 en only supplied portrait",
+      "pass": true,
+      "evidence": {
+        "url": "http://127.0.0.1:3100/_next/image?url=%2Fzulfikar.webp&w=384&q=75",
+        "complete": true,
+        "w": 320
+      }
+    },
+    {
+      "name": "1233 en current honest Wistara",
+      "pass": true,
+      "evidence": "Full Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nSep 2026 – Present\nWork & responsibilities\nSupporting ERPNext–CEISA customs integration and HR system planning.\nCoordinating AI-assisted development and translating business requirements into technical instructions\nVerifying document delivery and status in CEISA DEV\nInvestigating CEISA API documentation\nRunning UAT with ~10 Export-Import users\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "1233 en ERPNext skills",
+      "pass": true
+    },
+    {
+      "name": "1233 en degree",
+      "pass": true,
+      "evidence": "Education\n\nAug 2019 – Jul 2025\n\nUniversitas Bina Nusantara\n\nBachelor of Computer Science\n\nGPA\n3.01 / 4.00\nTOEFL ITP\n547\nThesis\nWebsite Rumah Kos Nur Residence (Laravel)"
+    },
+    {
+      "name": "1233 en GPA progress",
+      "pass": true
+    },
+    {
+      "name": "1233 en no certifications",
+      "pass": true
+    },
+    {
+      "name": "1233 en anchor about",
+      "pass": true,
+      "evidence": {
+        "top": 233.21875,
+        "bottom": 329.21875,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1233 en anchor experience",
+      "pass": true,
+      "evidence": {
+        "top": 203.28125,
+        "bottom": 251.28125,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1233 en anchor skills",
+      "pass": true,
+      "evidence": {
+        "top": 203.125,
+        "bottom": 251.125,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1233 en anchor projects",
+      "pass": true,
+      "evidence": {
+        "top": 202.921875,
+        "bottom": 250.921875,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1233 en anchor education",
+      "pass": true,
+      "evidence": {
+        "top": 203.359375,
+        "bottom": 251.359375,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1233 en anchor contact",
+      "pass": true,
+      "evidence": {
+        "top": 233.640625,
+        "bottom": 329.640625,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1233 en expands Seven Smarts",
+      "pass": true
+    },
+    {
+      "name": "1233 en collapses Seven Smarts",
+      "pass": true
+    },
+    {
+      "name": "1233 en nine case links",
+      "pass": true,
+      "evidence": 9
+    },
+    {
+      "name": "1233 en filter web",
+      "pass": true
+    },
+    {
+      "name": "1233 en filter integration",
+      "pass": true
+    },
+    {
+      "name": "1233 en integration scope",
+      "pass": true
+    },
+    {
+      "name": "1233 en filter all",
+      "pass": true
+    },
+    {
+      "name": "1233 en Mini ERP CTA",
+      "pass": true
+    },
+    {
+      "name": "1233 en AMS Live hidden",
+      "pass": true
+    },
+    {
+      "name": "1233 en required validation",
+      "pass": true
+    },
+    {
+      "name": "1233 en required fields",
+      "pass": true
+    },
+    {
+      "name": "1233 en no horizontal overflow",
+      "pass": true,
+      "evidence": {
+        "document": 0,
+        "body": 0
+      }
+    },
+    {
+      "name": "1233 en toggle works",
+      "pass": true
+    },
+    {
+      "name": "1233 en toggle URL",
+      "pass": true
+    },
+    {
+      "name": "1233 en locale survives reload",
+      "pass": true
+    },
+    {
+      "name": "1233 id load",
+      "pass": true
+    },
+    {
+      "name": "1233 id title",
+      "pass": true
+    },
+    {
+      "name": "1233 id section order",
+      "pass": true
+    },
+    {
+      "name": "1233 id no theme toggle",
+      "pass": true
+    },
+    {
+      "name": "1233 id one metadata description",
+      "pass": true
+    },
+    {
+      "name": "1233 id localized metadata",
+      "pass": true,
+      "evidence": "Zulfikar Airlangga Siswanto, Full Stack Developer di Jakarta yang membangun sistem bisnis, alur ERPNext, dan REST API."
+    },
+    {
+      "name": "1233 id OG Bolt asset",
+      "pass": true
+    },
+    {
+      "name": "1233 id OG title",
+      "pass": true
+    },
+    {
+      "name": "1233 id icon link",
+      "pass": true
+    },
+    {
+      "name": "1233 id Apple link",
+      "pass": true
+    },
+    {
+      "name": "1233 id location",
+      "pass": true
+    },
+    {
+      "name": "1233 id phone",
+      "pass": true
+    },
+    {
+      "name": "1233 id correct dial string",
+      "pass": true
+    },
+    {
+      "name": "1233 id date",
+      "pass": true
+    },
+    {
+      "name": "1233 id hero visible",
+      "pass": true
+    },
+    {
+      "name": "1233 id only supplied portrait",
+      "pass": true,
+      "evidence": {
+        "url": "http://127.0.0.1:3100/_next/image?url=%2Fzulfikar.webp&w=384&q=75",
+        "complete": true,
+        "w": 320
+      }
+    },
+    {
+      "name": "1233 id current honest Wistara",
+      "pass": true,
+      "evidence": "Full Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nSep 2026 – Sekarang\nPekerjaan & tanggung jawab\nMendukung integrasi kepabeanan ERPNext–CEISA dan perencanaan sistem HR.\nMengoordinasikan pengembangan berbantuan AI dan menerjemahkan kebutuhan bisnis menjadi instruksi teknis\nMemverifikasi pengiriman dan status dokumen di CEISA DEV\nMenelusuri dokumentasi API CEISA\nMenjalankan UAT bersama ~10 pengguna Ekspor-Impor\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "1233 id ERPNext skills",
+      "pass": true
+    },
+    {
+      "name": "1233 id degree",
+      "pass": true,
+      "evidence": "Pendidikan\n\nAgu 2019 – Jul 2025\n\nUniversitas Bina Nusantara\n\nBachelor of Computer Science\n\nIPK\n3.01 / 4.00\nTOEFL ITP\n547\nSkripsi\nWebsite Rumah Kos Nur Residence (Laravel)"
+    },
+    {
+      "name": "1233 id GPA progress",
+      "pass": true
+    },
+    {
+      "name": "1233 id no certifications",
+      "pass": true
+    },
+    {
+      "name": "1233 id anchor about",
+      "pass": true,
+      "evidence": {
+        "top": 233.8125,
+        "bottom": 377.8125,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1233 id anchor experience",
+      "pass": true,
+      "evidence": {
+        "top": 203.46875,
+        "bottom": 251.46875,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1233 id anchor skills",
+      "pass": true,
+      "evidence": {
+        "top": 203.3125,
+        "bottom": 251.3125,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1233 id anchor projects",
+      "pass": true,
+      "evidence": {
+        "top": 203.109375,
+        "bottom": 251.109375,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1233 id anchor education",
+      "pass": true,
+      "evidence": {
+        "top": 203.15625,
+        "bottom": 251.15625,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1233 id anchor contact",
+      "pass": true,
+      "evidence": {
+        "top": 233.4375,
+        "bottom": 281.4375,
+        "header": 81,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "1233 id expands Seven Smarts",
+      "pass": true
+    },
+    {
+      "name": "1233 id collapses Seven Smarts",
+      "pass": true
+    },
+    {
+      "name": "1233 id nine case links",
+      "pass": true,
+      "evidence": 9
+    },
+    {
+      "name": "1233 id filter web",
+      "pass": true
+    },
+    {
+      "name": "1233 id filter integration",
+      "pass": true
+    },
+    {
+      "name": "1233 id integration scope",
+      "pass": true
+    },
+    {
+      "name": "1233 id filter all",
+      "pass": true
+    },
+    {
+      "name": "1233 id Mini ERP CTA",
+      "pass": true
+    },
+    {
+      "name": "1233 id AMS Live hidden",
+      "pass": true
+    },
+    {
+      "name": "1233 id required validation",
+      "pass": true
+    },
+    {
+      "name": "1233 id required fields",
+      "pass": true
+    },
+    {
+      "name": "1233 id no horizontal overflow",
+      "pass": true,
+      "evidence": {
+        "document": 0,
+        "body": 0
+      }
+    },
+    {
+      "name": "1233 id toggle works",
+      "pass": true
+    },
+    {
+      "name": "1233 id toggle URL",
+      "pass": true
+    },
+    {
+      "name": "1233 id locale survives reload",
+      "pass": true
+    },
+    {
+      "name": "768 en load",
+      "pass": true
+    },
+    {
+      "name": "768 en title",
+      "pass": true
+    },
+    {
+      "name": "768 en section order",
+      "pass": true
+    },
+    {
+      "name": "768 en no theme toggle",
+      "pass": true
+    },
+    {
+      "name": "768 en one metadata description",
+      "pass": true
+    },
+    {
+      "name": "768 en localized metadata",
+      "pass": true,
+      "evidence": "Zulfikar Airlangga Siswanto, Full Stack Developer in Jakarta building business systems, ERPNext workflows, and REST APIs."
+    },
+    {
+      "name": "768 en OG Bolt asset",
+      "pass": true
+    },
+    {
+      "name": "768 en OG title",
+      "pass": true
+    },
+    {
+      "name": "768 en icon link",
+      "pass": true
+    },
+    {
+      "name": "768 en Apple link",
+      "pass": true
+    },
+    {
+      "name": "768 en location",
+      "pass": true
+    },
+    {
+      "name": "768 en phone",
+      "pass": true
+    },
+    {
+      "name": "768 en correct dial string",
+      "pass": true
+    },
+    {
+      "name": "768 en date",
+      "pass": true
+    },
+    {
+      "name": "768 en hero visible",
+      "pass": true
+    },
+    {
+      "name": "768 en only supplied portrait",
+      "pass": true,
+      "evidence": {
+        "url": "http://127.0.0.1:3100/_next/image?url=%2Fzulfikar.webp&w=384&q=75",
+        "complete": true,
+        "w": 320
+      }
+    },
+    {
+      "name": "768 en current honest Wistara",
+      "pass": true,
+      "evidence": "Full Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nSep 2026 – Present\nWork & responsibilities\nSupporting ERPNext–CEISA customs integration and HR system planning.\nCoordinating AI-assisted development and translating business requirements into technical instructions\nVerifying document delivery and status in CEISA DEV\nInvestigating CEISA API documentation\nRunning UAT with ~10 Export-Import users\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "768 en ERPNext skills",
+      "pass": true
+    },
+    {
+      "name": "768 en degree",
+      "pass": true,
+      "evidence": "Education\n\nAug 2019 – Jul 2025\n\nUniversitas Bina Nusantara\n\nBachelor of Computer Science\n\nGPA\n3.01 / 4.00\nTOEFL ITP\n547\nThesis\nWebsite Rumah Kos Nur Residence (Laravel)"
+    },
+    {
+      "name": "768 en GPA progress",
+      "pass": true
+    },
+    {
+      "name": "768 en no certifications",
+      "pass": true
+    },
+    {
+      "name": "768 en anchor about",
+      "pass": true,
+      "evidence": {
+        "top": 233.453125,
+        "bottom": 303.046875,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "768 en menu closes about",
+      "pass": true
+    },
+    {
+      "name": "768 en anchor experience",
+      "pass": true,
+      "evidence": {
+        "top": 202.703125,
+        "bottom": 237.5,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "768 en menu closes experience",
+      "pass": true
+    },
+    {
+      "name": "768 en anchor skills",
+      "pass": true,
+      "evidence": {
+        "top": 203.234375,
+        "bottom": 238.03125,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "768 en menu closes skills",
+      "pass": true
+    },
+    {
+      "name": "768 en anchor projects",
+      "pass": true,
+      "evidence": {
+        "top": 202.828125,
+        "bottom": 237.625,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "768 en menu closes projects",
+      "pass": true
+    },
+    {
+      "name": "768 en anchor education",
+      "pass": true,
+      "evidence": {
+        "top": 202.6875,
+        "bottom": 237.484375,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "768 en menu closes education",
+      "pass": true
+    },
+    {
+      "name": "768 en anchor contact",
+      "pass": true,
+      "evidence": {
+        "top": 233.765625,
+        "bottom": 303.359375,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "768 en menu closes contact",
+      "pass": true
+    },
+    {
+      "name": "768 en expands Seven Smarts",
+      "pass": true
+    },
+    {
+      "name": "768 en collapses Seven Smarts",
+      "pass": true
+    },
+    {
+      "name": "768 en nine case links",
+      "pass": true,
+      "evidence": 9
+    },
+    {
+      "name": "768 en filter web",
+      "pass": true
+    },
+    {
+      "name": "768 en filter integration",
+      "pass": true
+    },
+    {
+      "name": "768 en integration scope",
+      "pass": true
+    },
+    {
+      "name": "768 en filter all",
+      "pass": true
+    },
+    {
+      "name": "768 en Mini ERP CTA",
+      "pass": true
+    },
+    {
+      "name": "768 en AMS Live hidden",
+      "pass": true
+    },
+    {
+      "name": "768 en required validation",
+      "pass": true
+    },
+    {
+      "name": "768 en required fields",
+      "pass": true
+    },
+    {
+      "name": "768 en no horizontal overflow",
+      "pass": true,
+      "evidence": {
+        "document": 0,
+        "body": 0
+      }
+    },
+    {
+      "name": "768 en toggle works",
+      "pass": true
+    },
+    {
+      "name": "768 en toggle URL",
+      "pass": true
+    },
+    {
+      "name": "768 en locale survives reload",
+      "pass": true
+    },
+    {
+      "name": "768 id load",
+      "pass": true
+    },
+    {
+      "name": "768 id title",
+      "pass": true
+    },
+    {
+      "name": "768 id section order",
+      "pass": true
+    },
+    {
+      "name": "768 id no theme toggle",
+      "pass": true
+    },
+    {
+      "name": "768 id one metadata description",
+      "pass": true
+    },
+    {
+      "name": "768 id localized metadata",
+      "pass": true,
+      "evidence": "Zulfikar Airlangga Siswanto, Full Stack Developer di Jakarta yang membangun sistem bisnis, alur ERPNext, dan REST API."
+    },
+    {
+      "name": "768 id OG Bolt asset",
+      "pass": true
+    },
+    {
+      "name": "768 id OG title",
+      "pass": true
+    },
+    {
+      "name": "768 id icon link",
+      "pass": true
+    },
+    {
+      "name": "768 id Apple link",
+      "pass": true
+    },
+    {
+      "name": "768 id location",
+      "pass": true
+    },
+    {
+      "name": "768 id phone",
+      "pass": true
+    },
+    {
+      "name": "768 id correct dial string",
+      "pass": true
+    },
+    {
+      "name": "768 id date",
+      "pass": true
+    },
+    {
+      "name": "768 id hero visible",
+      "pass": true
+    },
+    {
+      "name": "768 id only supplied portrait",
+      "pass": true,
+      "evidence": {
+        "url": "http://127.0.0.1:3100/_next/image?url=%2Fzulfikar.webp&w=384&q=75",
+        "complete": true,
+        "w": 320
+      }
+    },
+    {
+      "name": "768 id current honest Wistara",
+      "pass": true,
+      "evidence": "Full Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nSep 2026 – Sekarang\nPekerjaan & tanggung jawab\nMendukung integrasi kepabeanan ERPNext–CEISA dan perencanaan sistem HR.\nMengoordinasikan pengembangan berbantuan AI dan menerjemahkan kebutuhan bisnis menjadi instruksi teknis\nMemverifikasi pengiriman dan status dokumen di CEISA DEV\nMenelusuri dokumentasi API CEISA\nMenjalankan UAT bersama ~10 pengguna Ekspor-Impor\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "768 id ERPNext skills",
+      "pass": true
+    },
+    {
+      "name": "768 id degree",
+      "pass": true,
+      "evidence": "Pendidikan\n\nAgu 2019 – Jul 2025\n\nUniversitas Bina Nusantara\n\nBachelor of Computer Science\n\nIPK\n3.01 / 4.00\nTOEFL ITP\n547\nSkripsi\nWebsite Rumah Kos Nur Residence (Laravel)"
+    },
+    {
+      "name": "768 id GPA progress",
+      "pass": true
+    },
+    {
+      "name": "768 id no certifications",
+      "pass": true
+    },
+    {
+      "name": "768 id anchor about",
+      "pass": true,
+      "evidence": {
+        "top": 233.453125,
+        "bottom": 337.84375,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "768 id menu closes about",
+      "pass": true
+    },
+    {
+      "name": "768 id anchor experience",
+      "pass": true,
+      "evidence": {
+        "top": 203.296875,
+        "bottom": 238.09375,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "768 id menu closes experience",
+      "pass": true
+    },
+    {
+      "name": "768 id anchor skills",
+      "pass": true,
+      "evidence": {
+        "top": 202.828125,
+        "bottom": 237.625,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "768 id menu closes skills",
+      "pass": true
+    },
+    {
+      "name": "768 id anchor projects",
+      "pass": true,
+      "evidence": {
+        "top": 203.421875,
+        "bottom": 238.21875,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "768 id menu closes projects",
+      "pass": true
+    },
+    {
+      "name": "768 id anchor education",
+      "pass": true,
+      "evidence": {
+        "top": 203.265625,
+        "bottom": 238.0625,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "768 id menu closes education",
+      "pass": true
+    },
+    {
+      "name": "768 id anchor contact",
+      "pass": true,
+      "evidence": {
+        "top": 233.34375,
+        "bottom": 268.140625,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "768 id menu closes contact",
+      "pass": true
+    },
+    {
+      "name": "768 id expands Seven Smarts",
+      "pass": true
+    },
+    {
+      "name": "768 id collapses Seven Smarts",
+      "pass": true
+    },
+    {
+      "name": "768 id nine case links",
+      "pass": true,
+      "evidence": 9
+    },
+    {
+      "name": "768 id filter web",
+      "pass": true
+    },
+    {
+      "name": "768 id filter integration",
+      "pass": true
+    },
+    {
+      "name": "768 id integration scope",
+      "pass": true
+    },
+    {
+      "name": "768 id filter all",
+      "pass": true
+    },
+    {
+      "name": "768 id Mini ERP CTA",
+      "pass": true
+    },
+    {
+      "name": "768 id AMS Live hidden",
+      "pass": true
+    },
+    {
+      "name": "768 id required validation",
+      "pass": true
+    },
+    {
+      "name": "768 id required fields",
+      "pass": true
+    },
+    {
+      "name": "768 id no horizontal overflow",
+      "pass": true,
+      "evidence": {
+        "document": 0,
+        "body": 0
+      }
+    },
+    {
+      "name": "768 id toggle works",
+      "pass": true
+    },
+    {
+      "name": "768 id toggle URL",
+      "pass": true
+    },
+    {
+      "name": "768 id locale survives reload",
+      "pass": true
+    },
+    {
+      "name": "390 en load",
+      "pass": true
+    },
+    {
+      "name": "390 en title",
+      "pass": true
+    },
+    {
+      "name": "390 en section order",
+      "pass": true
+    },
+    {
+      "name": "390 en no theme toggle",
+      "pass": true
+    },
+    {
+      "name": "390 en one metadata description",
+      "pass": true
+    },
+    {
+      "name": "390 en localized metadata",
+      "pass": true,
+      "evidence": "Zulfikar Airlangga Siswanto, Full Stack Developer in Jakarta building business systems, ERPNext workflows, and REST APIs."
+    },
+    {
+      "name": "390 en OG Bolt asset",
+      "pass": true
+    },
+    {
+      "name": "390 en OG title",
+      "pass": true
+    },
+    {
+      "name": "390 en icon link",
+      "pass": true
+    },
+    {
+      "name": "390 en Apple link",
+      "pass": true
+    },
+    {
+      "name": "390 en location",
+      "pass": true
+    },
+    {
+      "name": "390 en phone",
+      "pass": true
+    },
+    {
+      "name": "390 en correct dial string",
+      "pass": true
+    },
+    {
+      "name": "390 en date",
+      "pass": true
+    },
+    {
+      "name": "390 en hero visible",
+      "pass": true
+    },
+    {
+      "name": "390 en only supplied portrait",
+      "pass": true,
+      "evidence": {
+        "url": "http://127.0.0.1:3100/_next/image?url=%2Fzulfikar.webp&w=256&q=75",
+        "complete": true,
+        "w": 239
+      }
+    },
+    {
+      "name": "390 en current honest Wistara",
+      "pass": true,
+      "evidence": "Full Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nSep 2026 – Present\nWork & responsibilities\nSupporting ERPNext–CEISA customs integration and HR system planning.\nCoordinating AI-assisted development and translating business requirements into technical instructions\nVerifying document delivery and status in CEISA DEV\nInvestigating CEISA API documentation\nRunning UAT with ~10 Export-Import users\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "390 en ERPNext skills",
+      "pass": true
+    },
+    {
+      "name": "390 en degree",
+      "pass": true,
+      "evidence": "Education\n\nAug 2019 – Jul 2025\n\nUniversitas Bina Nusantara\n\nBachelor of Computer Science\n\nGPA\n3.01 / 4.00\nTOEFL ITP\n547\nThesis\nWebsite Rumah Kos Nur Residence (Laravel)"
+    },
+    {
+      "name": "390 en GPA progress",
+      "pass": true
+    },
+    {
+      "name": "390 en no certifications",
+      "pass": true
+    },
+    {
+      "name": "390 en anchor about",
+      "pass": true,
+      "evidence": {
+        "top": 203.84375,
+        "bottom": 275.84375,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "390 en menu closes about",
+      "pass": true
+    },
+    {
+      "name": "390 en anchor experience",
+      "pass": true,
+      "evidence": {
+        "top": 173.34375,
+        "bottom": 209.34375,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "390 en menu closes experience",
+      "pass": true
+    },
+    {
+      "name": "390 en anchor skills",
+      "pass": true,
+      "evidence": {
+        "top": 172.546875,
+        "bottom": 208.546875,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "390 en menu closes skills",
+      "pass": true
+    },
+    {
+      "name": "390 en anchor projects",
+      "pass": true,
+      "evidence": {
+        "top": 173.140625,
+        "bottom": 209.140625,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "390 en menu closes projects",
+      "pass": true
+    },
+    {
+      "name": "390 en anchor education",
+      "pass": true,
+      "evidence": {
+        "top": 172.8125,
+        "bottom": 208.8125,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "390 en menu closes education",
+      "pass": true
+    },
+    {
+      "name": "390 en anchor contact",
+      "pass": true,
+      "evidence": {
+        "top": 203.09375,
+        "bottom": 275.09375,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "390 en menu closes contact",
+      "pass": true
+    },
+    {
+      "name": "390 en expands Seven Smarts",
+      "pass": true
+    },
+    {
+      "name": "390 en collapses Seven Smarts",
+      "pass": true
+    },
+    {
+      "name": "390 en nine case links",
+      "pass": true,
+      "evidence": 9
+    },
+    {
+      "name": "390 en filter web",
+      "pass": true
+    },
+    {
+      "name": "390 en filter integration",
+      "pass": true
+    },
+    {
+      "name": "390 en integration scope",
+      "pass": true
+    },
+    {
+      "name": "390 en filter all",
+      "pass": true
+    },
+    {
+      "name": "390 en Mini ERP CTA",
+      "pass": true
+    },
+    {
+      "name": "390 en AMS Live hidden",
+      "pass": true
+    },
+    {
+      "name": "390 en required validation",
+      "pass": true
+    },
+    {
+      "name": "390 en required fields",
+      "pass": true
+    },
+    {
+      "name": "390 en no horizontal overflow",
+      "pass": true,
+      "evidence": {
+        "document": 0,
+        "body": 0
+      }
+    },
+    {
+      "name": "390 en Escape menu",
+      "pass": true
+    },
+    {
+      "name": "390 en toggle works",
+      "pass": true
+    },
+    {
+      "name": "390 en toggle URL",
+      "pass": true
+    },
+    {
+      "name": "390 en locale survives reload",
+      "pass": true
+    },
+    {
+      "name": "390 id load",
+      "pass": true
+    },
+    {
+      "name": "390 id title",
+      "pass": true
+    },
+    {
+      "name": "390 id section order",
+      "pass": true
+    },
+    {
+      "name": "390 id no theme toggle",
+      "pass": true
+    },
+    {
+      "name": "390 id one metadata description",
+      "pass": true
+    },
+    {
+      "name": "390 id localized metadata",
+      "pass": true,
+      "evidence": "Zulfikar Airlangga Siswanto, Full Stack Developer di Jakarta yang membangun sistem bisnis, alur ERPNext, dan REST API."
+    },
+    {
+      "name": "390 id OG Bolt asset",
+      "pass": true
+    },
+    {
+      "name": "390 id OG title",
+      "pass": true
+    },
+    {
+      "name": "390 id icon link",
+      "pass": true
+    },
+    {
+      "name": "390 id Apple link",
+      "pass": true
+    },
+    {
+      "name": "390 id location",
+      "pass": true
+    },
+    {
+      "name": "390 id phone",
+      "pass": true
+    },
+    {
+      "name": "390 id correct dial string",
+      "pass": true
+    },
+    {
+      "name": "390 id date",
+      "pass": true
+    },
+    {
+      "name": "390 id hero visible",
+      "pass": true
+    },
+    {
+      "name": "390 id only supplied portrait",
+      "pass": true,
+      "evidence": {
+        "url": "http://127.0.0.1:3100/_next/image?url=%2Fzulfikar.webp&w=256&q=75",
+        "complete": true,
+        "w": 239
+      }
+    },
+    {
+      "name": "390 id current honest Wistara",
+      "pass": true,
+      "evidence": "Full Stack Developer Staff\n\nPT Wistara Jaya Ananta\n\nJakarta, Indonesia\n\nSep 2026 – Sekarang\nPekerjaan & tanggung jawab\nMendukung integrasi kepabeanan ERPNext–CEISA dan perencanaan sistem HR.\nMengoordinasikan pengembangan berbantuan AI dan menerjemahkan kebutuhan bisnis menjadi instruksi teknis\nMemverifikasi pengiriman dan status dokumen di CEISA DEV\nMenelusuri dokumentasi API CEISA\nMenjalankan UAT bersama ~10 pengguna Ekspor-Impor\nERPNext\nREST API (CEISA integration)\nPostman\nHermes Agent\nChatGPT\nClaude Code\nCursor\nCopilot"
+    },
+    {
+      "name": "390 id ERPNext skills",
+      "pass": true
+    },
+    {
+      "name": "390 id degree",
+      "pass": true,
+      "evidence": "Pendidikan\n\nAgu 2019 – Jul 2025\n\nUniversitas Bina Nusantara\n\nBachelor of Computer Science\n\nIPK\n3.01 / 4.00\nTOEFL ITP\n547\nSkripsi\nWebsite Rumah Kos Nur Residence (Laravel)"
+    },
+    {
+      "name": "390 id GPA progress",
+      "pass": true
+    },
+    {
+      "name": "390 id no certifications",
+      "pass": true
+    },
+    {
+      "name": "390 id anchor about",
+      "pass": true,
+      "evidence": {
+        "top": 203.84375,
+        "bottom": 275.84375,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "390 id menu closes about",
+      "pass": true
+    },
+    {
+      "name": "390 id anchor experience",
+      "pass": true,
+      "evidence": {
+        "top": 173.03125,
+        "bottom": 209.03125,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "390 id menu closes experience",
+      "pass": true
+    },
+    {
+      "name": "390 id anchor skills",
+      "pass": true,
+      "evidence": {
+        "top": 173.015625,
+        "bottom": 209.015625,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "390 id menu closes skills",
+      "pass": true
+    },
+    {
+      "name": "390 id anchor projects",
+      "pass": true,
+      "evidence": {
+        "top": 172.609375,
+        "bottom": 208.609375,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "390 id menu closes projects",
+      "pass": true
+    },
+    {
+      "name": "390 id anchor education",
+      "pass": true,
+      "evidence": {
+        "top": 173.265625,
+        "bottom": 209.265625,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "390 id menu closes education",
+      "pass": true
+    },
+    {
+      "name": "390 id anchor contact",
+      "pass": true,
+      "evidence": {
+        "top": 203.546875,
+        "bottom": 239.546875,
+        "header": 73,
+        "viewport": 1000
+      }
+    },
+    {
+      "name": "390 id menu closes contact",
+      "pass": true
+    },
+    {
+      "name": "390 id expands Seven Smarts",
+      "pass": true
+    },
+    {
+      "name": "390 id collapses Seven Smarts",
+      "pass": true
+    },
+    {
+      "name": "390 id nine case links",
+      "pass": true,
+      "evidence": 9
+    },
+    {
+      "name": "390 id filter web",
+      "pass": true
+    },
+    {
+      "name": "390 id filter integration",
+      "pass": true
+    },
+    {
+      "name": "390 id integration scope",
+      "pass": true
+    },
+    {
+      "name": "390 id filter all",
+      "pass": true
+    },
+    {
+      "name": "390 id Mini ERP CTA",
+      "pass": true
+    },
+    {
+      "name": "390 id AMS Live hidden",
+      "pass": true
+    },
+    {
+      "name": "390 id required validation",
+      "pass": true
+    },
+    {
+      "name": "390 id required fields",
+      "pass": true
+    },
+    {
+      "name": "390 id no horizontal overflow",
+      "pass": true,
+      "evidence": {
+        "document": 0,
+        "body": 0
+      }
+    },
+    {
+      "name": "390 id Escape menu",
+      "pass": true
+    },
+    {
+      "name": "390 id toggle works",
+      "pass": true
+    },
+    {
+      "name": "390 id toggle URL",
+      "pass": true
+    },
+    {
+      "name": "390 id locale survives reload",
+      "pass": true
+    },
+    {
+      "name": "nine stable case routes",
+      "pass": true,
+      "evidence": [
+        "/projects/mini-erp-invoicing-system",
+        "/projects/pixelqueue",
+        "/projects/article-management-system",
+        "/projects/modular-erp-operations-platform",
+        "/projects/ecommerce-sales-mobile-app",
+        "/projects/warehouse-picking-delivery-app",
+        "/projects/multi-company-saas-builder",
+        "/projects/dynamic-internal-app-platform",
+        "/projects/boarding-house-management-system-nur-residence"
+      ]
+    },
+    {
+      "name": "/projects/mini-erp-invoicing-system en loads",
+      "pass": true
+    },
+    {
+      "name": "/projects/mini-erp-invoicing-system en metadata",
+      "pass": true
+    },
+    {
+      "name": "/projects/mini-erp-invoicing-system id loads",
+      "pass": true
+    },
+    {
+      "name": "/projects/mini-erp-invoicing-system id metadata",
+      "pass": true
+    },
+    {
+      "name": "/projects/pixelqueue en loads",
+      "pass": true
+    },
+    {
+      "name": "/projects/pixelqueue en metadata",
+      "pass": true
+    },
+    {
+      "name": "/projects/pixelqueue id loads",
+      "pass": true
+    },
+    {
+      "name": "/projects/pixelqueue id metadata",
+      "pass": true
+    },
+    {
+      "name": "/projects/article-management-system en loads",
+      "pass": true
+    },
+    {
+      "name": "/projects/article-management-system en metadata",
+      "pass": true
+    },
+    {
+      "name": "AMS detail hidden en",
+      "pass": true
+    },
+    {
+      "name": "AMS full image en",
+      "pass": true,
+      "evidence": {
+        "fit": "contain",
+        "w": 1022,
+        "h": 461,
+        "nw": 1120,
+        "nh": 504
+      }
+    },
+    {
+      "name": "/projects/article-management-system id loads",
+      "pass": true
+    },
+    {
+      "name": "/projects/article-management-system id metadata",
+      "pass": true
+    },
+    {
+      "name": "AMS detail hidden id",
+      "pass": true
+    },
+    {
+      "name": "AMS full image id",
+      "pass": true,
+      "evidence": {
+        "fit": "contain",
+        "w": 1022,
+        "h": 461,
+        "nw": 1120,
+        "nh": 504
+      }
+    },
+    {
+      "name": "/projects/modular-erp-operations-platform en loads",
+      "pass": true
+    },
+    {
+      "name": "/projects/modular-erp-operations-platform en metadata",
+      "pass": true
+    },
+    {
+      "name": "/projects/modular-erp-operations-platform id loads",
+      "pass": true
+    },
+    {
+      "name": "/projects/modular-erp-operations-platform id metadata",
+      "pass": true
+    },
+    {
+      "name": "/projects/ecommerce-sales-mobile-app en loads",
+      "pass": true
+    },
+    {
+      "name": "/projects/ecommerce-sales-mobile-app en metadata",
+      "pass": true
+    },
+    {
+      "name": "/projects/ecommerce-sales-mobile-app id loads",
+      "pass": true
+    },
+    {
+      "name": "/projects/ecommerce-sales-mobile-app id metadata",
+      "pass": true
+    },
+    {
+      "name": "/projects/warehouse-picking-delivery-app en loads",
+      "pass": true
+    },
+    {
+      "name": "/projects/warehouse-picking-delivery-app en metadata",
+      "pass": true
+    },
+    {
+      "name": "/projects/warehouse-picking-delivery-app id loads",
+      "pass": true
+    },
+    {
+      "name": "/projects/warehouse-picking-delivery-app id metadata",
+      "pass": true
+    },
+    {
+      "name": "/projects/multi-company-saas-builder en loads",
+      "pass": true
+    },
+    {
+      "name": "/projects/multi-company-saas-builder en metadata",
+      "pass": true
+    },
+    {
+      "name": "/projects/multi-company-saas-builder id loads",
+      "pass": true
+    },
+    {
+      "name": "/projects/multi-company-saas-builder id metadata",
+      "pass": true
+    },
+    {
+      "name": "/projects/dynamic-internal-app-platform en loads",
+      "pass": true
+    },
+    {
+      "name": "/projects/dynamic-internal-app-platform en metadata",
+      "pass": true
+    },
+    {
+      "name": "/projects/dynamic-internal-app-platform id loads",
+      "pass": true
+    },
+    {
+      "name": "/projects/dynamic-internal-app-platform id metadata",
+      "pass": true
+    },
+    {
+      "name": "/projects/boarding-house-management-system-nur-residence en loads",
+      "pass": true
+    },
+    {
+      "name": "/projects/boarding-house-management-system-nur-residence en metadata",
+      "pass": true
+    },
+    {
+      "name": "/projects/boarding-house-management-system-nur-residence id loads",
+      "pass": true
+    },
+    {
+      "name": "/projects/boarding-house-management-system-nur-residence id metadata",
+      "pass": true
+    },
+    {
+      "name": "asset favicon.ico",
+      "pass": true,
+      "evidence": {
+        "status": 200,
+        "bytes": 6491,
+        "sha256": "ff5aedee1f909fae6bc5a44f5895aba487d547e8e6f8c2ee475a3e14925a3e86"
+      }
+    },
+    {
+      "name": "asset favicon-192.png",
+      "pass": true,
+      "evidence": {
+        "status": 200,
+        "bytes": 11765,
+        "sha256": "8463af12a378e5027391ecb28f1d0589340246e7f8275da19b0e01054f855007"
+      }
+    },
+    {
+      "name": "asset favicon-512.png",
+      "pass": true,
+      "evidence": {
+        "status": 200,
+        "bytes": 41933,
+        "sha256": "42e455b07054cbf81f6a1448ba316c517b30c84034fc0261c2185e2e19b40c16"
+      }
+    },
+    {
+      "name": "asset apple-touch-icon.png",
+      "pass": true,
+      "evidence": {
+        "status": 200,
+        "bytes": 10931,
+        "sha256": "dd4e6a8ad8e3e56a2a538136eb2f999898708a2bb8d00143ff9500a410382e9c"
+      }
+    },
+    {
+      "name": "asset og-image.png",
+      "pass": true,
+      "evidence": {
+        "status": 200,
+        "bytes": 62463,
+        "sha256": "4ea9f92c295a404313f6e6892014a95408478b1c6ebb24e39c8cfeed849ede90"
+      }
+    },
+    {
+      "name": "asset zulfikar.webp",
+      "pass": true,
+      "evidence": {
+        "status": 200,
+        "bytes": 13388,
+        "sha256": "a8c0cee1146b7916d07bd7ce57fe180b0c104aa5d14796ff4bde28f96c44a076"
+      }
+    },
+    {
+      "name": "asset Zulfikar Airlangga Siswanto-resume.pdf",
+      "pass": true,
+      "evidence": {
+        "status": 200,
+        "bytes": 46512,
+        "sha256": "d70841436c74ced3f9fb3fe9d2ccd19318c8a9e57caca4ef31d11d430b37fa3a"
+      }
+    },
+    {
+      "name": "zip not deployed",
+      "pass": true
+    },
+    {
+      "name": "server-rendered hero without JS",
+      "pass": true
+    },
+    {
+      "name": "no browser exceptions",
+      "pass": true,
+      "evidence": []
+    }
+  ],
+  "pages": [
+    {
+      "route": "/projects/mini-erp-invoicing-system",
+      "locale": "en",
+      "status": 200,
+      "broken": []
+    },
+    {
+      "route": "/projects/mini-erp-invoicing-system",
+      "locale": "id",
+      "status": 200,
+      "broken": []
+    },
+    {
+      "route": "/projects/pixelqueue",
+      "locale": "en",
+      "status": 200,
+      "broken": []
+    },
+    {
+      "route": "/projects/pixelqueue",
+      "locale": "id",
+      "status": 200,
+      "broken": []
+    },
+    {
+      "route": "/projects/article-management-system",
+      "locale": "en",
+      "status": 200,
+      "broken": []
+    },
+    {
+      "route": "/projects/article-management-system",
+      "locale": "id",
+      "status": 200,
+      "broken": []
+    },
+    {
+      "route": "/projects/modular-erp-operations-platform",
+      "locale": "en",
+      "status": 200,
+      "broken": []
+    },
+    {
+      "route": "/projects/modular-erp-operations-platform",
+      "locale": "id",
+      "status": 200,
+      "broken": []
+    },
+    {
+      "route": "/projects/ecommerce-sales-mobile-app",
+      "locale": "en",
+      "status": 200,
+      "broken": []
+    },
+    {
+      "route": "/projects/ecommerce-sales-mobile-app",
+      "locale": "id",
+      "status": 200,
+      "broken": []
+    },
+    {
+      "route": "/projects/warehouse-picking-delivery-app",
+      "locale": "en",
+      "status": 200,
+      "broken": []
+    },
+    {
+      "route": "/projects/warehouse-picking-delivery-app",
+      "locale": "id",
+      "status": 200,
+      "broken": []
+    },
+    {
+      "route": "/projects/multi-company-saas-builder",
+      "locale": "en",
+      "status": 200,
+      "broken": []
+    },
+    {
+      "route": "/projects/multi-company-saas-builder",
+      "locale": "id",
+      "status": 200,
+      "broken": []
+    },
+    {
+      "route": "/projects/dynamic-internal-app-platform",
+      "locale": "en",
+      "status": 200,
+      "broken": []
+    },
+    {
+      "route": "/projects/dynamic-internal-app-platform",
+      "locale": "id",
+      "status": 200,
+      "broken": []
+    },
+    {
+      "route": "/projects/boarding-house-management-system-nur-residence",
+      "locale": "en",
+      "status": 200,
+      "broken": []
+    },
+    {
+      "route": "/projects/boarding-house-management-system-nur-residence",
+      "locale": "id",
+      "status": 200,
+      "broken": []
+    }
+  ],
+  "errors": [],
+  "started": "2026-11-30T06:39:44.436Z",
+  "finished": "2026-11-30T06:40:23.656Z"
+}

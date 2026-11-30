@@ -1,150 +1,91 @@
 'use client';
 
-import { useMemo, useState } from 'react';
-import type { Locale } from '@/data/dictionary';
-import { projects, type ProjectCategory } from '@/data/projects';
-import { SectionHeading } from './SectionHeading';
-import Link from 'next/link';
-import { projectSlug } from '@/data/project-utils';
+import { useState } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
+import type { Locale } from '@/data/dictionary';
+import { projects, type CaseStudy } from '@/data/projects';
+import { projectSlug } from '@/data/project-utils';
 
-type ProjectsText = {
-  eyebrow: string;
-  title: string;
-  description: string;
-  contributions: string;
-  filters: Record<'all' | ProjectCategory, string>;
-  viewCaseStudy: string;
-  hideCaseStudy: string;
-  liveDemo: string;
-  frontendGithub: string;
-  backendGithub: string;
-  labels: Record<'overview' | 'problem' | 'solution' | 'role' | 'stack' | 'features' | 'challenges' | 'decisions' | 'impact' | 'confidentiality' | 'workflow', string>;
-};
+type Filter = 'all' | 'web' | 'integration';
+const filters: Filter[] = ['all', 'web', 'integration'];
+const integrationTools = ['ERPNext', 'REST API', 'Postman', 'Hermes', 'ChatGPT', 'Claude Code', 'Cursor', 'Copilot'];
 
-const filterKeys: Array<'all' | ProjectCategory> = ['all', 'web', 'mobile', 'backend', 'erp', 'saas', 'academic'];
+export function matchesProjectFilter(project: CaseStudy, filter: Filter) {
+  if (filter === 'web') return !project.categories.includes('mobile');
+  if (filter === 'integration') return project.categories.includes('erp') || project.techStack.some((tech) => ['REST API', 'Fastify'].includes(tech));
+  return true;
+}
 
-export function Projects({ t, locale, theme }: { t: ProjectsText; locale: Locale; theme: 'dark' | 'light' }) {
-  const [activeFilter, setActiveFilter] = useState<'all' | ProjectCategory>('all');
-
-  const isDark = theme === 'dark';
-
-  const filteredProjects = useMemo(() => {
-    const all = projects[locale];
-    const publicWork = all.filter((project) => !project.type.includes('Confidential') && !project.type.includes('Rahasia')).slice(0, 3);
-    const confidentialWork = all.filter((project) => project.type.includes('Confidential') || project.type.includes('Rahasia')).slice(0, 3);
-    return [...publicWork, ...confidentialWork].filter((project) => activeFilter === 'all' || (project.categories as ProjectCategory[]).includes(activeFilter));
-  }, [activeFilter, locale]);
+export function Projects({ locale }: { locale: Locale }) {
+  const [activeFilter, setActiveFilter] = useState<Filter>('all');
+  const isId = locale === 'id';
+  const labels = isId
+    ? { all: 'Semua', web: 'Aplikasi Web', integration: 'Integrasi' }
+    : { all: 'All', web: 'Web Apps', integration: 'Integration' };
+  const filteredProjects = projects[locale].filter((project) => matchesProjectFilter(project, activeFilter));
+  const showCurrentWork = activeFilter !== 'web';
 
   return (
-    <section id="projects" className="px-4 py-20 sm:py-24">
-      <div className="mx-auto max-w-7xl">
-        <SectionHeading eyebrow={t.eyebrow} title={t.title} description={t.description} theme={theme} />
+    <section id="projects" className="section" aria-labelledby="projects-title">
+      <div className="container">
+        <h2 id="projects-title" className="section-title">{isId ? 'Proyek & studi kasus' : 'Projects & case studies'}</h2>
+        <p className="section-copy">{isId
+          ? 'Aplikasi web, sistem operasional, dan integrasi API. Studi kasus profesional tetap anonim.'
+          : 'Web applications, operational systems, and API integrations. Professional case studies remain anonymized.'}</p>
 
-        <div className="mb-8 flex flex-wrap gap-3" role="tablist" aria-label="Project filters">
-          {filterKeys.map((key) => {
-            const active = activeFilter === key;
-            return (
-              <button
-                id={`filter-${key}-button`}
-                key={key}
-                type="button"
-                onClick={() => {
-                  setActiveFilter(key);
-
-                }}
-                className={
-                  active
-                    ? 'rounded-full bg-cyan-300 px-4 py-2 text-sm font-black text-slate-950 shadow-lg shadow-cyan-500/20'
-                    : isDark
-                      ? 'rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm font-bold text-slate-300 transition hover:bg-white/10 hover:text-white'
-                      : 'rounded-full border border-slate-200 bg-white/80 px-4 py-2 text-sm font-bold text-slate-700 transition hover:bg-slate-50 hover:text-slate-950'
-                }
-                aria-pressed={active}
-              >
-                {t.filters[key]}
-              </button>
-            );
-          })}
+        <div className="filter-row mt-8" role="group" aria-label={isId ? 'Filter proyek' : 'Project filters'}>
+          {filters.map((filter) => (
+            <button key={filter} type="button" className="filter-button" aria-pressed={activeFilter === filter} onClick={() => setActiveFilter(filter)}>
+              {labels[filter]}
+            </button>
+          ))}
         </div>
+        <p className="muted my-5 text-sm" role="status" aria-live="polite" aria-atomic="true">
+          {filteredProjects.length} {isId ? 'dari' : 'of'} {projects[locale].length} {isId ? 'studi kasus' : 'case studies'}
+          {showCurrentWork ? (isId ? ' + ringkasan pekerjaan saat ini' : ' + current work summary') : ''}
+        </p>
 
-        <div className="grid gap-6 lg:grid-cols-2">
-          {filteredProjects.map((project, index) => {
+        {showCurrentWork ? (
+          <article className="project-feature mb-6 border border-indigo-100 bg-indigo-50/40 p-6 sm:p-8" aria-labelledby="integration-title">
+            <p className="muted text-sm">{isId ? 'Pekerjaan saat ini' : 'Current work'} · PT Wistara Jaya Ananta</p>
+            <h3 id="integration-title" className="mt-3 text-2xl font-semibold tracking-tight">ERPNext × CEISA</h3>
+            <p className="mt-4 max-w-3xl leading-7 text-zinc-600">{isId
+              ? 'Koordinasi integrasi berbantuan AI: verifikasi CEISA DEV, dokumentasi API, koordinasi UAT (~10), dan perencanaan HR. Peran berfokus pada koordinasi, verifikasi, dan dokumentasi, bukan pengembangan kode.'
+              : 'AI-assisted integration coordination: CEISA DEV verification, API documentation, UAT coordination (~10), and HR planning. The role focuses on coordination, verification, and documentation, not writing code.'}</p>
+            <ul className="mt-5 flex flex-wrap gap-2" aria-label={isId ? 'Alat yang digunakan' : 'Tools used'}>
+              {integrationTools.map((tool) => <li key={tool} className="pill">{tool}</li>)}
+            </ul>
+            <div className="project-links mt-6">
+              <Link href={`/?lang=${locale}#experience`} prefetch={false} className="button button-secondary">{isId ? 'Lihat pengalaman' : 'View experience'}</Link>
+            </div>
+          </article>
+        ) : null}
+
+        <div className="project-grid">
+          {filteredProjects.map((project) => {
+            const index = projects[locale].indexOf(project);
+            const featured = index === 0;
             return (
-              <article key={project.title} className={isDark ? 'overflow-hidden rounded-[2rem] border border-white/10 bg-white/[0.06] shadow-2xl shadow-black/10 backdrop-blur transition hover:-translate-y-1 hover:border-cyan-300/40' : 'overflow-hidden rounded-[2rem] border border-slate-200 bg-white/80 shadow-2xl shadow-slate-200/70 backdrop-blur transition hover:-translate-y-1 hover:border-cyan-300/70'}>
-                <div className="grid gap-0 md:grid-cols-[0.9fr_1.1fr]">
-                  <div className={isDark ? 'border-b border-white/10 bg-slate-950/35 p-6 md:border-b-0 md:border-r' : 'border-b border-slate-200 bg-slate-50/80 p-6 md:border-b-0 md:border-r'}>
-                    <div className="mb-5 flex items-center justify-between gap-4">
-                      <span className={isDark ? 'rounded-full border border-amber-300/25 bg-amber-300/10 px-3 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-amber-100' : 'rounded-full border border-amber-300 bg-amber-50 px-3 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-amber-700'}>{project.type}</span>
-                      <span className="text-sm font-black text-cyan-400">0{index + 1}</span>
-                    </div>
-                    {project.demoVideo ? <video controls preload="metadata" className="mb-4 aspect-video w-full rounded-2xl object-cover"><source src={project.demoVideo} /></video> : project.demoGif ? <Image unoptimized src={project.demoGif} alt={`${project.title} demo`} width={1280} height={720} className="mb-4 aspect-video w-full rounded-2xl object-cover" /> : project.screenshot ? <Image src={project.screenshot} alt={`${project.title} application screenshot`} width={1280} height={720} className="mb-4 aspect-video w-full rounded-2xl object-cover object-top" /> : null}
-                    <div className={isDark ? 'rounded-3xl border border-white/10 bg-gradient-to-br from-cyan-300/10 via-violet-400/10 to-amber-300/10 p-4' : 'rounded-3xl border border-slate-200 bg-gradient-to-br from-cyan-50 via-violet-50 to-amber-50 p-4'}>
-                      <div className="space-y-3">
-                        {project.workflow.map((step, stepIndex) => (
-                          <div key={step} className={isDark ? 'flex items-center gap-3 rounded-2xl bg-slate-950/45 p-3' : 'flex items-center gap-3 rounded-2xl bg-white/80 p-3'}>
-                            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-cyan-300 text-xs font-black text-slate-950">{stepIndex + 1}</span>
-                            <span className={isDark ? 'text-sm font-bold text-slate-200' : 'text-sm font-bold text-slate-700'}>{step}</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="p-6 sm:p-7">
-                    <h3 className={isDark ? 'text-2xl font-black tracking-[-0.03em] text-white' : 'text-2xl font-black tracking-[-0.03em] text-slate-950'}>{project.title}</h3>
-                    <p className={isDark ? 'mt-4 leading-7 text-slate-300' : 'mt-4 leading-7 text-slate-700'}>{project.summary}</p>
-                    {project.status ? <p className="mt-3 text-sm font-bold text-amber-300">{project.status}</p> : null}
-                    <div className="mt-5 flex flex-wrap gap-2">
-                      {project.techStack.map((tech) => (
-                        <span key={tech} className={isDark ? 'rounded-full bg-white/10 px-3 py-2 text-xs font-bold text-slate-100' : 'rounded-full bg-slate-100 px-3 py-2 text-xs font-bold text-slate-700'}>{tech}</span>
-                      ))}
-                    </div>
-                    <div className="mt-7 flex flex-wrap gap-3">
-                      {project.liveUrl && project.liveDemoLabel ? (
-                        <a
-                          id={`live-demo-${index + 1}-link`}
-                          href={project.liveUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex rounded-2xl bg-gradient-to-r from-cyan-300 to-violet-400 px-5 py-3 text-sm font-black text-slate-950 transition hover:-translate-y-1"
-                        >
-                          {project.liveDemoLabel}
-                        </a>
-                      ) : null}
-                      {project.githubUrl ? (
-                        <a
-                          id={`github-${index + 1}-link`}
-                          href={project.githubUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className={isDark ? 'inline-flex rounded-2xl border border-white/10 bg-white/10 px-5 py-3 text-sm font-black text-white transition hover:-translate-y-1 hover:bg-white/15' : 'inline-flex rounded-2xl border border-slate-200 bg-white px-5 py-3 text-sm font-black text-slate-950 transition hover:-translate-y-1 hover:bg-slate-50'}
-                        >
-                          {project.backendGithubUrl ? t.frontendGithub : 'GitHub'}
-                        </a>
-                      ) : null}
-                      {project.backendGithubUrl ? (
-                        <a
-                          href={project.backendGithubUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className={isDark ? 'inline-flex rounded-2xl border border-white/10 bg-white/10 px-5 py-3 text-sm font-black text-white transition hover:-translate-y-1 hover:bg-white/15' : 'inline-flex rounded-2xl border border-slate-200 bg-white px-5 py-3 text-sm font-black text-slate-950 transition hover:-translate-y-1 hover:bg-slate-50'}
-                        >
-                          {t.backendGithub}
-                        </a>
-                      ) : null}
-                      <Link href={`/projects/${projectSlug(projects.en[projects[locale].indexOf(project)].title)}?lang=${locale}`} className={isDark ? 'inline-flex rounded-2xl border border-white/10 bg-white/10 px-5 py-3 text-sm font-black text-white' : 'inline-flex rounded-2xl border border-slate-200 bg-white px-5 py-3 text-sm font-black text-slate-950'}>
-                        {t.viewCaseStudy} →
-                      </Link>
-                    </div>
-                  </div>
+              <article key={project.title} className={`project-card${featured ? ' project-feature' : ''}`}>
+                {featured ? <Image src="/projects/mini-erp.png" alt={isId ? 'Tampilan Mini ERP Invoicing System' : 'Mini ERP Invoicing System screenshot'} width={640} height={360} sizes="(max-width: 640px) 100vw, 320px" className="mb-6 h-auto w-full max-w-xs rounded-md border border-zinc-200 object-contain" /> : null}
+                <p className="muted text-sm">{project.type}</p>
+                <h3 className="mt-3 text-xl font-semibold tracking-tight">{project.title}</h3>
+                <p className="mt-4 leading-7 text-zinc-600">{project.summary}</p>
+                {project.status ? <p className="muted mt-4 text-sm leading-6">{project.status}</p> : null}
+                <ul className="mt-5 flex flex-wrap gap-2" aria-label={isId ? 'Teknologi' : 'Technology'}>
+                  {project.techStack.slice(0, 6).map((tech) => <li key={tech} className="pill">{tech}</li>)}
+                </ul>
+                <div className="project-links mt-6">
+                  <Link href={`/projects/${projectSlug(projects.en[index].title)}?lang=${locale}`} prefetch={false} className="button button-secondary">{isId ? 'Baca studi kasus' : 'Read case study'}</Link>
+                  {project.liveUrl && project.liveDemoLabel ? <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="button button-primary">{project.liveDemoLabel}</a> : null}
+                  {project.githubUrl ? <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="button button-secondary">{project.backendGithubUrl ? 'Frontend GitHub' : 'GitHub'}</a> : null}
+                  {project.backendGithubUrl ? <a href={project.backendGithubUrl} target="_blank" rel="noopener noreferrer" className="button button-secondary">Backend GitHub</a> : null}
                 </div>
-
               </article>
             );
           })}
         </div>
-        <div className="mt-10 text-center"><Link href={`/projects?lang=${locale}`} className="inline-flex rounded-2xl bg-cyan-300 px-6 py-3 font-black text-slate-950">{locale === 'id' ? 'Lihat Semua Proyek' : 'View All Projects'} →</Link></div>
       </div>
     </section>
   );

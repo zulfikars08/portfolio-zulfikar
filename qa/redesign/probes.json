@@ -1,0 +1,107 @@
+{
+  "interceptedFailure": {
+    "feedback": "Sorry, something went wrong. Please try again or contact me via WhatsApp.",
+    "inputRetained": true
+  },
+  "interceptedSuccess": {
+    "feedback": "Thank you! Your message has been sent successfully. I will review it and reply as soon as possible.",
+    "inputCleared": true,
+    "calls": 2,
+    "payloadValid": true
+  },
+  "publicDemos": [
+    {
+      "url": "https://mini-erp-invoicing.vercel.app",
+      "finalUrl": "https://mini-erp-invoicing.vercel.app/login",
+      "status": 200,
+      "demoPrefilled": true,
+      "elapsedMs": 1139,
+      "scope": "Login landing only; no login submitted"
+    },
+    {
+      "url": "https://sharing-vision-frontend-silk.vercel.app/",
+      "finalUrl": "https://sharing-vision-frontend-silk.vercel.app/posts",
+      "status": 200,
+      "elapsedMs": 18393,
+      "empty": true,
+      "apiFailure": false,
+      "loading": false,
+      "scope": "Read-only; no seeding or writes"
+    }
+  ],
+  "localPerformance": {
+    "paint": [
+      {
+        "name": "first-paint",
+        "startTime": 216
+      },
+      {
+        "name": "first-contentful-paint",
+        "startTime": 216
+      }
+    ],
+    "transfers": [
+      {
+        "name": "image?url=%2Fzulfikar.webp&w=256&q=75",
+        "bytes": 4402,
+        "type": "link"
+      },
+      {
+        "name": "0pw-z-ew1fg2o.css",
+        "bytes": 7554,
+        "type": "link"
+      },
+      {
+        "name": "0dhbjz-xsmu83.js",
+        "bytes": 6438,
+        "type": "link"
+      },
+      {
+        "name": "15orcrkp-_9ct.js",
+        "bytes": 10859,
+        "type": "script"
+      },
+      {
+        "name": "1upe53-127sm4.js",
+        "bytes": 71281,
+        "type": "script"
+      },
+      {
+        "name": "2-5nk792mwq2y.js",
+        "bytes": 40783,
+        "type": "script"
+      },
+      {
+        "name": "turbopack-2gfm-lj8qce99.js",
+        "bytes": 4451,
+        "type": "script"
+      },
+      {
+        "name": "05-c3ty_6dwfk.js",
+        "bytes": 1752,
+        "type": "script"
+      },
+      {
+        "name": "14mrh2-p_w84d.js",
+        "bytes": 13175,
+        "type": "script"
+      },
+      {
+        "name": "1rxncug86bump.js",
+        "bytes": 2804,
+        "type": "script"
+      },
+      {
+        "name": "3bbnp81c6meqc.js",
+        "bytes": 11225,
+        "type": "script"
+      },
+      {
+        "name": "0qa2ocxuzdlsd.js",
+        "bytes": 17751,
+        "type": "script"
+      }
+    ],
+    "heroVisible": true
+  }
+}
